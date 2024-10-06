@@ -19,7 +19,9 @@ Cons: The ball tilt switch may remain on or off continuously due to gravity. A d
 
 ## Physical device design and implementation Node 3
 Through the ball tilt switch, the motion state is obtained.
-![af35f8fae9a8873736cf8a1a154f84b](https://github.com/user-attachments/assets/53638a90-0712-49b7-b603-b2e78d044000)
+
+![a5790a81bc83d882b6c737dee28a8d0](https://github.com/user-attachments/assets/7d4496e7-0f24-44ed-b26d-ff344be4d07a)
+
 
 Obstacles and how to overcome them:
 When trying to communicate with the computer using Arduino Uno R3, we encountered problems. According to the conventional method, the communication between Arduino Uno and the computer needs to use Python to create a serial port listening interface to realize Arduino listening. But this approach is too complicated.
