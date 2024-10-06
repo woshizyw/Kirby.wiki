@@ -78,78 +78,78 @@ Prototype drawing and style design
 
 The Function page code is here:
 
-<body>
+`<body>`
 
-    <div class="container">
-        <h1>STEP RECORD</h1>
-        <div class="steps">
-            <p>User1:<span class="step-count" id="aStepCount">0</span></p>
-            <p>User2:<span class="step-count" id="dStepCount">0</span></p>
-        </div>
-        <div class="buttons">
-            <button id="resetBtn">Reset</button>
-        </div>
-    </div>
+    `<div class="container">`
+        `<h1>STEP RECORD</h1>`
+        `<div class="steps">`
+            `<p>User1:<span class="step-count" id="aStepCount">0</span></p>`
+            `<p>User2:<span class="step-count" id="dStepCount">0</span></p>`
+        `</div>`
+        `<div class="buttons">`
+            `<button id="resetBtn">Reset</button>`
+        `</div>`
+    `</div>`
 
-    <div class="footer-nav">
-        <img src="images/Frame 30.png" alt="Home Icon">
-        <img src="images/Frame 31.png" alt="Calendar Icon">
-        <img src="images/Frame 32.png" alt="Workout Icon">
-        <img src="images/Frame 33.png" alt="Profile Icon">
-    </div>
+    `<div class="footer-nav">`
+        `<img src="images/Frame 30.png" alt="Home Icon">`
+        `<img src="images/Frame 31.png" alt="Calendar Icon">`
+        `<img src="images/Frame 32.png" alt="Workout Icon">`
+        `<img src="images/Frame 33.png" alt="Profile Icon">`
+    `</div>`
 
-    <script>
-        let aPressCount = 0;  // A press times
-        let dPressCount = 0;  // D press times
-        let aStepCount = 0;   // A steps
-        let dStepCount = 0;   // D steps
+    `<script>`
+        `let aPressCount = 0;  // A press times`
+        `let dPressCount = 0;  // D press times`
+        `let aStepCount = 0;   // A steps`
+        `let dStepCount = 0;   // D steps`
 
-        const aStepDisplay = document.getElementById('aStepCount');
-        const dStepDisplay = document.getElementById('dStepCount');
-        const resetBtn = document.getElementById('resetBtn');
+        `const aStepDisplay = document.getElementById('aStepCount');`
+        `const dStepDisplay = document.getElementById('dStepCount');`
+        `const resetBtn = document.getElementById('resetBtn');`
 
-        // update
-        function updateSteps() {
-            aStepDisplay.textContent = aStepCount;
-            dStepDisplay.textContent = dStepCount;
-        }
+        `// update`
+        `function updateSteps() {`
+            `aStepDisplay.textContent = aStepCount;`
+            `dStepDisplay.textContent = dStepCount;`
+        `}`
 
-        // Listen press event
-        document.addEventListener('keydown', (event) => {
-            if (event.key === 'a' || event.key === 'A') {
-                aPressCount++;
-                if (aPressCount >= 10) {
-                    aStepCount++;
-                    aPressCount = 0; // reset 
-                }
-            }
-            if (event.key === 'd' || event.key === 'D') {
-                dPressCount++;
-                if (dPressCount >= 10) {
-                    dStepCount++;
-                    dPressCount = 0; // reset
-                }
-            }
-            updateSteps();
-        });
+        `// Listen press event`
+        `document.addEventListener('keydown', (event) => {`
+            `if (event.key === 'a' || event.key === 'A') {`
+                `aPressCount++;`
+                `if (aPressCount >= 10) {`
+                    `aStepCount++;`
+                    `aPressCount = 0; // reset `
+                `}`
+            `}`
+            `if (event.key === 'd' || event.key === 'D') {`
+                `dPressCount++;`
+                `if (dPressCount >= 10) {`
+                    `dStepCount++;`
+                    `dPressCount = 0; // reset`
+                `}`
+            `}`
+            `updateSteps();`
+        `});`
 
-        // reset steps
-        function resetSteps() {
-            aPressCount = 0;
-            dPressCount = 0;
-            aStepCount = 0;
-            dStepCount = 0;
-            updateSteps();
-        }
+        `// reset steps`
+        `function resetSteps() {`
+            `aPressCount = 0;`
+            `dPressCount = 0;`
+            `aStepCount = 0;`
+            `dStepCount = 0;`
+            `updateSteps();`
+        `}`
 
-        // reset evnet 
-        resetBtn.addEventListener('click', resetSteps);
+        `// reset evnet `
+        `resetBtn.addEventListener('click', resetSteps);`
 
-        // initalize 
-        updateSteps();
-    </script>
-</body>
-</html>
+        `// initalize `
+        `updateSteps();`
+    `</script>`
+`</body>`
+
 
 # Data analysis and Evaluation ---- Yves Yang
 
