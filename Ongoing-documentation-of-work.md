@@ -139,3 +139,22 @@ The Function page code is here:
 </html>
 `
 
+# Prototype drawing and style design ---- Haige Cao
+
+## Title 1
+
+## Title 2
+
+# Function page construction and function realization ---- Yuwei Zhou
+
+## Title 1
+
+## Title 2
+
+# Data analysis and Evaluation ---- Yves Yang
+
+## Title 1
+
+## Title 2
+
+
