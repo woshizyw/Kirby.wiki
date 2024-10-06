@@ -78,7 +78,7 @@ Prototype drawing and style design
 ## Title 2
 
 
-# Function page construction and function realization ---- Yuwei Zhou
+# Function page construction and function implementation---- Yuwei Zhou
 
 ## Title 1
 
