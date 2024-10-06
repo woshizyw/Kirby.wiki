@@ -78,7 +78,6 @@ Prototype drawing and style design
 
 The Function page code is here:
 
-`
 <body>
 
     <div class="container">
@@ -151,7 +150,6 @@ The Function page code is here:
     </script>
 </body>
 </html>
-`
 
 # Data analysis and Evaluation ---- Yves Yang
 
