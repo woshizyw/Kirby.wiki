@@ -41,6 +41,174 @@ Burn a HEX file of the keyboard to the Arduino in Flip and done.
 
 ![image](https://github.com/user-attachments/assets/e962c470-c934-42a5-8d88-f3e772e1361d)
 
+## Physical device design and implementation Node 4
 
+In the code, it is written that when the potential of pin 5 and pin 7 changes, the keys of keyboard A and D will be entered into the computer. In addition, I set a button to prevent the user from mis-touching. When the user presses the button and shakes the ball tilt switch, the correct signal is entered.
 
+The next step is to fix the sensor into the model of a bracelet, here I choose to use a cardboard as the carrier of the device. After adjusting the orientation, you can paste the sensor on it.
+
+In the code, it is written that when the potential of pin 5 and pin 7 changes, the keys of keyboard A and D will be entered into the computer. In addition, I set a button to prevent the user from mis-touching. When the user presses the button and shakes the ball tilt switch, the correct signal is entered.
+
+The next step is to fix the sensor into the model of a bracelet, here I choose to use a cardboard as the carrier of the device. After adjusting the orientation, you can paste the sensor on it.
+
+![74f2ad51afb56ff3bc9fe446216596a](https://github.com/user-attachments/assets/3f43ec08-b393-4ea3-9930-fd1ecf8b6eb6)
+
+In addition, we also need a simple feature page to display the motion data detected by the sensor. According to the prototype diagram made by Haige and I, Yuwei needs to build the main feature function page to display the motion data. The plan will calculate the number of keystrokes entered by the simulated keyboard as the number of steps of the user's movement and display it on the page.
+![image](https://github.com/user-attachments/assets/7ec2f74a-fbb8-4703-bbcb-5cd11c18ec63)
+
+`<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>counter</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #F4D5D5;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+        .container {
+            max-width: 375px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        h1 {
+            font-size: 24px;
+            color: #333;
+        }
+        .steps {
+            font-size: 24px;
+            margin: 20px 0;
+            color: #E46F63;
+        }
+        .step-count {
+            font-size: 48px;
+            color: #333;
+        }
+        .buttons {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+        }
+        .buttons button {
+            background-color: #E46F63;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .buttons button:hover {
+            background-color: #D05453;
+        }
+        .footer-nav {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: #E46F63;
+            padding: 10px 0;
+            display: flex;
+            justify-content: space-around;
+        }
+        .footer-nav img {
+            width: 25px;
+            height: 25px;
+        }
+        .footer-nav img {
+             width: 25px;
+             height: 25px;
+             transition: transform 0.3s ease, filter 0.3s ease;
+        }
+        .footer-nav img:hover {
+            transform: scale(1.2);
+            filter: brightness(1.3);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>STEP RECORD</h1>
+        <div class="steps">
+            <p>User1:<span class="step-count" id="aStepCount">0</span></p>
+            <p>User2:<span class="step-count" id="dStepCount">0</span></p>
+        </div>
+        <div class="buttons">
+            <button id="resetBtn">Reset</button>
+        </div>
+    </div>
+
+    <div class="footer-nav">
+        <img src="images/Frame 30.png" alt="Home Icon">
+        <img src="images/Frame 31.png" alt="Calendar Icon">
+        <img src="images/Frame 32.png" alt="Workout Icon">
+        <img src="images/Frame 33.png" alt="Profile Icon">
+    </div>
+
+    <script>
+        let aPressCount = 0;  // A press times
+        let dPressCount = 0;  // D press times
+        let aStepCount = 0;   // A steps
+        let dStepCount = 0;   // D steps
+
+        const aStepDisplay = document.getElementById('aStepCount');
+        const dStepDisplay = document.getElementById('dStepCount');
+        const resetBtn = document.getElementById('resetBtn');
+
+        // update
+        function updateSteps() {
+            aStepDisplay.textContent = aStepCount;
+            dStepDisplay.textContent = dStepCount;
+        }
+
+        // Listen press event
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'a' || event.key === 'A') {
+                aPressCount++;
+                if (aPressCount >= 10) {
+                    aStepCount++;
+                    aPressCount = 0; // reset 
+                }
+            }
+            if (event.key === 'd' || event.key === 'D') {
+                dPressCount++;
+                if (dPressCount >= 10) {
+                    dStepCount++;
+                    dPressCount = 0; // reset
+                }
+            }
+            updateSteps();
+        });
+
+        // reset steps
+        function resetSteps() {
+            aPressCount = 0;
+            dPressCount = 0;
+            aStepCount = 0;
+            dStepCount = 0;
+            updateSteps();
+        }
+
+        // reset evnet 
+        resetBtn.addEventListener('click', resetSteps);
+
+        // initalize 
+        updateSteps();
+    </script>
+</body>
+</html>
+`
 
