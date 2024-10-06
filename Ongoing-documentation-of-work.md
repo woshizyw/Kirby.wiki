@@ -36,7 +36,7 @@ Follow the tutorial and try to burn an Arduino into a keyboard simulator.
 
 After writing code into Arduino normally, the DFU mode can be entered by shorting the two pins shown in the picture.
 
-`hello world`
+sport watch (wearable device) arduino code [the arduino code](https://github.com/woshizyw/Kirby/blob/main/the%20watch.ino)
 
 ![bb85e4577cfac5df6f08b3c5a7bc042](https://github.com/user-attachments/assets/15813658-c664-4682-aec1-c53c09bd962a)
 
