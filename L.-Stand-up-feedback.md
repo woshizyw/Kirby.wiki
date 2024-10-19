@@ -12,3 +12,18 @@ The design of the multilingual support for international students was acknowledg
 Future Improvement Directions: Teachers suggested that the team focus on developing the social interaction design to keep users interested in long-term engagement and sustain their motivation to use the app through frequent content updates, as well as validating the core functionality to guarantee stability of data synchronisation and user logging.
 
 # Stand up 2
+
+Matching Mechanism: One of the app's primary functions is user matching, and the team has to clarify if users may choose to match with friends or at random. It is advised that users be shown both matching alternatives and be free to choose because this has a direct impact on their social experience. This adaptability can help the app appeal to a wider range of users.
+
+Methods of Assessment: The main assessment instrument is *scenario-based analysis**. It examines how users react and engage inside the app, particularly when matching, interacting, and completing athletic tasks, by simulating real-life situations. Teams may better grasp the user experience and underlying demands by using scenario-based analysis.
+
+Balance of gamification components: The faculty team advised against relying too much on virtual incentive systems, even if gamification components (such points and medals) might be useful in increasing user engagement. It is advised to incorporate customised accomplishment display elements, including a tracking of the user's health status, to make the user believe that they are making steady progress and to encourage them to reach long-term health objectives.
+
+User feedback integration: The faculty team advises the team to keep incorporating user input into the design, particularly when refining essential elements like social interactions and workout progress displays. The team may make more focused changes to the prototype by using user testing to learn more about user preferences and feature usability.
+
+UI design and user experience: The faculty team suggests making the app's UI even simpler and more optimised so that users can quickly locate access points to features like social interactions, workout recording, and matching. The entire user experience will be enhanced by lowering the learning cost for users through a simpler and easier-to-use design.
+
+Data display and customised advice: According to the instructor team, the app should offer both individualised workout recommendations and real-time data synchronisation and presentation. To assist the user in creating a more sensible exercise regimen, the system need to produce personalised suggestions based on the user's daily statistics, health state, and exercise history.
+
+
+
