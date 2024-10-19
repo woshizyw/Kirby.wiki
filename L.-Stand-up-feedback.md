@@ -1,4 +1,4 @@
-# Stand up 1 feedback
+# Stand up 1 
 
 In order to make sure that the functionality satisfies the needs of various user groups, the faculty team recommended additional refinement of the needs of different types of users, particularly more in-depth analyses of social motivations. They acknowledged the initial research and found that the understanding of users' exercise habits and motivations was accurate.
 
