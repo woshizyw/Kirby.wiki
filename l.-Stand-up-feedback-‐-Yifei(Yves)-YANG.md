@@ -24,6 +24,8 @@ User feedback integration: The faculty team advises the team to keep incorporati
 UI design and user experience: The faculty team suggests making the app's UI even simpler and more optimised so that users can quickly locate access points to features like social interactions, workout recording, and matching. The entire user experience will be enhanced by lowering the learning cost for users through a simpler and easier-to-use design.
 
 Data display and customised advice: According to the instructor team, the app should offer both individualised workout recommendations and real-time data synchronisation and presentation. To assist the user in creating a more sensible exercise regimen, the system need to produce personalised suggestions based on the user's daily statistics, health state, and exercise history.
-
+![c96adf9c1d6896c3b44014cbf60f16c](https://github.com/user-attachments/assets/43d05ec9-a225-44d6-9475-b90014f4dd26)
+![e09163c21c79d233eaab3a7ff5c1705](https://github.com/user-attachments/assets/9d770bfa-19d9-4aa7-a11d-d83a46fb2918)
+![170eff8adffc780c1f59501ec4797bb](https://github.com/user-attachments/assets/e7ac6ebc-5ecf-4e8a-92c2-8ffae8ceb6ff)
 
 
