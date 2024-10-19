@@ -1,4 +1,4 @@
-# Design Process Overview - Yifei(Yves) YANG & Yuwei ZHOU & Haige CAO & Yuming ZENG
+# Ongoing documentation of work - Yifei(Yves) YANG & Yuwei ZHOU & Haige CAO & Yuming ZENG
 
 
 
