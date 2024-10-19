@@ -6,7 +6,7 @@ Potential Risks: With extensive use, there's an increased risk of data breaches 
 
 Recommendations:
 Privacy by Design: Incorporate privacy safeguards from the beginning, ensuring data minimization, anonymization, and robust security measures.
-User Consent:Obtain explicit, informed consent for data collection and sharing, allowing users to opt-out or modify their preferences easily.
+User Consent:Obtain explicit, informed consent for data collection and sharing, allowing users to opt-out or modify their preferences easily.
 
 2. User Autonomy and Manipulation
 
