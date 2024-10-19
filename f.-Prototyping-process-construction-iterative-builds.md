@@ -77,6 +77,20 @@ Initially, we wanted to integrate the buttons in an environment, such as a high-
 
 **However, sensors fixed in the environment, do not conform to the concept of design. In particular, it does not fit with the design philosophy of Mobile.**
 
+So, we needed to take the design one step further and make it integrated into the user rather than fixed to the environment. I got my inspiration from some of the moves in the high leg lift: when people are doing a high leg lift, it's customary to touch the palm of the hand with the knee. If the detection button is integrated into the wearable device we designed, and the button can be touched while raising the leg, the detection can be completed.
+
+Therefore, I transplanted the button to a small bread board, and pared the bread class on the cardboard, and kept the button down, so that users could touch the button when they raised their legs high, and then realized the detection of high lifting legs.
+
+The picture below is the layout and setup of the upgraded physical prototype.
+
+![1595da7ac137fd2b8be5da64a9f6957](https://github.com/user-attachments/assets/5c2bcac4-3df2-4da4-aaac-96f960a57d12)
+![f38024a080fcf3c1ecf81b6d6637de4](https://github.com/user-attachments/assets/15db16e7-c21e-48ae-9b4d-53a6ab1e7afa)
+
+In the integrated physical prototype, PIN 7 needs to be connected to port 7 of the Arduino, the positive electrode is connected to the 3.3v power supply, the GND is connected to the negative electrode, and the pin on the button is connected to straight 5. A 1K ohm resistor is connected at the negative end of the sensor. The physical interaction device will work.
+
+At this point, the design, implementation and upgrade of the physical prototype have all been completed. The physical prototype is correctly connected to the Arduino, and connected to the computer through the USB port of the Arduino board, the interaction of the functional prototype can be realized.
+
+The construction and design process of the functional web page is as follows.
 
 # Function page construction and function implementation---- Yuwei Zhou
 ## 1. Overall Design
