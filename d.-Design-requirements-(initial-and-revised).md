@@ -67,12 +67,21 @@ Goals and Expectations
 Revised 
 
 Refined Problem Space: Challenges for Fitness Beginners
+
 After our first stand-up meeting, we realized that our original problem space was too broad. We refined it by focusing on a specific target audience: university students who are fitness beginners. These students are less familiar with gym equipment, visit the gym less frequently than regular fitness enthusiasts, and prefer flexible workout options beyond the gym. They also value companionship during workouts. Based on this focus, we further adjusted our problem space:
-Dependence on Gym Facilities
+
+1.Dependence on Gym Facilities
+
 Relying on gyms limits flexibility. Gym schedules, overcrowding, or unfamiliarity with equipment create barriers to exercise. Fitness beginners need alternatives to stay active outside traditional gym environments.
-Limited Workout Companions
+
+2.Limited Workout Companions
+
 Many fitness beginners express a desire for workout partners, whether experienced or not. Due to their lack of fitness knowledge, they prefer having someone to guide or accompany them through workouts.
-Boring Solo Workouts
+
+3.Boring Solo Workouts
+
 Fitness beginners often prefer diverse activities, such as basketball or cycling. They find gym equipment too complicated to learn and quickly become bored with repetitive solo routines. Without variety or shared experiences, they lose interest and struggle to maintain long-term motivation.
-Lack of Motivation
+
+4.Lack of Motivation
+
 Staying motivated is a major challenge, especially without social support. Fitness beginners need a sense of connection and encouragement to keep them engaged and consistent.
