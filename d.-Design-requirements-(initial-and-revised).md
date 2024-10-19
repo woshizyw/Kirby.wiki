@@ -66,47 +66,13 @@ Goals and Expectations
 
 Revised 
 
-Revised Design Requirements)
-1. Exercise habits and preferences
-
-Variety of sport types: The application should support a variety of sport types, covering e.g. running, swimming, yoga, team sports (e.g. basketball, frisbee, etc.). Users can choose different types of sports according to their personal preferences.
-Balance between solo and social sports: Most users prefer solo sports because they can arrange their own time and pace, but the app should encourage social sports to increase fun and motivation by exercising with friends or groups.
-2. Motivation for exercise
-
-Health and Stress Management: The app should emphasise the importance of exercise in reducing stress and maintaining health, and provide incentives related to health management (e.g. exercise reminders, progress tracking).
-Satisfaction of social needs: Through social interaction, the app can enhance users' motivation to exercise. Users can invite friends to exercise with them or share exercise results through the platform, gaining interaction and support from friends or social groups.
-3. Exercise-related app features
-
-Simplified Functions: Users feedback that they would like the app to have simple and intuitive functions, such as the ability to easily record exercise logs. Meanwhile, practical functions such as progress tracking, video instruction, and punch card rewards should be retained.
-Social Functions: The app should integrate social sharing functions, so that users can share their exercise progress and receive likes and comments through social platforms, and these social feedbacks can further enhance users' motivation to exercise.
-4. Exercise Barriers
-
-Time Management and Academic Stress: The app should have a smart scheduling function to help users find time for exercise in their busy study or work schedules. With the reminder function, the app can recommend appropriate exercise time to the user.
-Environmental factors: The app should incorporate local geography and weather information to help users choose the right type of exercise and venue. For example, for users in Brisbane, the app can recommend flat running routes or indoor sports venues.
-5. Social and gamification elements
-The effect of social interactions on motivation: The app should encourage users to increase their motivation to exercise through social interactions by providing features such as social challenges, friend interactions, likes, etc. Users can increase their participation by exercising with friends.
-Effectiveness of gamification incentives: The app should include gamification elements such as points, medals or virtual rewards to motivate users by completing exercise challenges. The app can also generate daily tasks based on users' exercise performance to encourage them to complete their goals.
-6. Special needs of international students
-
-Multi-language support and localisation: In order to accommodate international students who are not native English speakers, the app should provide multi-language support features. At the same time, it should recommend appropriate types of sports and social activities based on the user's cultural background to help them better adapt to the local sports culture.
-Sports venue information: The app should provide detailed information about sports venues, especially the opening hours and availability of campus facilities, to help users better schedule their sports.
-
-Inspiration for Improvement)
-Social interaction driven:
-Apps should integrate social features so that users can share their exercise data (e.g., steps, calories burned) in real time, receive encouragement through virtual interactions with friends or classmates, and initiate exercise challenges to add interest.
-Real-time feedback and motivation:
-The app should track the user's exercise data in real-time through smart devices and tell them how they are performing through a feedback mechanism. At the same time, users can set personalised exercise goals and receive real-time reminders to keep them on track. Likes and comments in social networks will further motivate them to keep exercising.
-Gamification elements of the app:
-Applications can introduce gamification elements in the form of points, medals or virtual rewards, where users are rewarded for completing exercise challenges. Additionally, the app can generate daily tasks based on the user's performance, encouraging them to complete the necessary amount of exercise.
-Mobile device integration:
-The app should support integration with devices such as smart bands and mobile phones to synchronise exercise data via Bluetooth or Wi-Fi. Based on this data, the app can generate personalised exercise recommendations for the user, including the best time, place and intensity to help the user better manage their time and maintain regular exercise.
-Language and cultural support:
-Apps designed for international students should have multi-language support and recommend the right type of exercise and social activities, such as team sports or individual sports, based on the user's cultural background to help them better adapt to the local sports atmosphere.
-
-Key Suggestions
-(Exercise Habits and Motivatio):
-Emphasising the importance of exercise in managing stress and maintaining health, the app should provide features that support users' mental relaxation and health management.
-Scheduling:
-Addressing the issue of academic stress and time management, the app should help users to organise exercise time according to study and work schedules.
-Social and Personalised Support:
-The app should provide personalised exercise advice and community support, specifically addressing the unique circumstances of international students, such as academic pressures and time constraints, to help them join the exercise community, share experiences and encourage each other.
+Refined Problem Space: Challenges for Fitness Beginners
+After our first stand-up meeting, we realized that our original problem space was too broad. We refined it by focusing on a specific target audience: university students who are fitness beginners. These students are less familiar with gym equipment, visit the gym less frequently than regular fitness enthusiasts, and prefer flexible workout options beyond the gym. They also value companionship during workouts. Based on this focus, we further adjusted our problem space:
+Dependence on Gym Facilities
+Relying on gyms limits flexibility. Gym schedules, overcrowding, or unfamiliarity with equipment create barriers to exercise. Fitness beginners need alternatives to stay active outside traditional gym environments.
+Limited Workout Companions
+Many fitness beginners express a desire for workout partners, whether experienced or not. Due to their lack of fitness knowledge, they prefer having someone to guide or accompany them through workouts.
+Boring Solo Workouts
+Fitness beginners often prefer diverse activities, such as basketball or cycling. They find gym equipment too complicated to learn and quickly become bored with repetitive solo routines. Without variety or shared experiences, they lose interest and struggle to maintain long-term motivation.
+Lack of Motivation
+Staying motivated is a major challenge, especially without social support. Fitness beginners need a sense of connection and encouragement to keep them engaged and consistent.
