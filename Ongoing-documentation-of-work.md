@@ -226,7 +226,7 @@ Prototype drawing and style design
 ## Title 2
 
 
-# Data analysis and Evaluation ---- Yves Yang
+# Evaluation ---- Yves Yang
 
 ## Week 10 first evaluation
 
