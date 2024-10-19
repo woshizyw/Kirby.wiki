@@ -4,35 +4,31 @@
 
 
 
-# The design and implementation process of physical interaction prototype is recorded --- Yuming Zeng 
-## Physical device design and implementation Node 1
-Based on our design, we will design a functional physical interaction device to be used as an exhibit demonstration for Tradeshow.
-In our design, we expect to obtain the user's motion status through wearable devices, and to be able to display and obtain motion data.
+# The design and implementation process of physical interaction prototype --- Yuming Zeng 
+## Design ideas
+Based on the user requirements analysis and the positioning of the problem space, I drew a schematic of the initial physical prototype interaction.
 ![5a8a62a932e91875d77c2debf209d18](https://github.com/user-attachments/assets/6c2f971c-0da3-4f99-a08e-b7798501ccfb)
 
-## Physical device design and implementation Node 2
-The current design goal is to display each other before the user through the recording of the wearable device as a method for the user to motivate each other before.
+## Physical device Functional splitting
+The design task is the need to use user movement data of each other as a competition through the recording of wearable devices, as a method for users to motivate each other to move together and accompany the movement.
 
-Breaking down the requirements leads to three tasks of functional prototyping:
 1. An exercise bracelet detects movement.
 2. Motion state is converted to data.
 3. The data is displayed in the APP (computer) which means the computer can receive the signal.
 
 Under the analysis of these requirements, the design can use Arduino as the medium of communication before the hardware. In the sensors provided by Arduino, the ball tilt switch can be used as the detection of the motion state.
 
-Using a ball tilt switch has the following advantages and disadvantages.
-Advantages: Simple, quick and convenient to use, no extra steps are required, only need to connect to the circuit, and record the state when the circuit is closed.
-Cons: The ball tilt switch may remain on or off continuously due to gravity. A device is required to control the enabling of this sensor.
+The use of Arduino can be used as a communication tool for the hardware.
 
-## Physical device design and implementation Node 3
+A ball tilt switch can be used as a detection of the motion state.
+
+## To achieve communication with the computer
 Through the ball tilt switch, the motion state is obtained.
 
 ![a5790a81bc83d882b6c737dee28a8d0](https://github.com/user-attachments/assets/7d4496e7-0f24-44ed-b26d-ff344be4d07a)
 
 
-Obstacles and how to overcome them:
-When trying to communicate with the computer using Arduino Uno R3, we encountered problems. According to the conventional method, the communication between Arduino Uno and the computer needs to use Python to create a serial port listening interface to realize Arduino listening. But this approach is too complicated.
-I used the method of burning Arduino.
+I will use the method of burning Arduino for the communication between hardware. I refer to the tutorial below to provide ideas for my implementation.
 Methods reference: https://www.instructables.com/How-to-Make-a-Arduino-HID-Keyboard/
 
 Considering that the serial listener is too complex to make, I used a keyboard simulator to implement the listener.
@@ -52,19 +48,21 @@ Burn a HEX file of the keyboard to the Arduino in Flip and done.
 
 ![image](https://github.com/user-attachments/assets/e962c470-c934-42a5-8d88-f3e772e1361d)
 
-## Physical device design and implementation Node 4
+## Completion of running action detection
 
-In the code, it is written that when the potential of pin 5 and pin 7 changes, the keys of keyboard A and D will be entered into the computer. In addition, I set a button to prevent the user from mis-touching. When the user presses the button and shakes the ball tilt switch, the correct signal is entered.
+Code development:
 
-The next step is to fix the sensor into the model of a bracelet, here I choose to use a cardboard as the carrier of the device. After adjusting the orientation, you can paste the sensor on it.
+The input of the A and D keys is transmitted to the computer by monitoring the electric potential change of pin 5 and pin 7.
+A button is designed to avoid the false trigger of the user and ensure the accuracy of the signal input.
+The input signal is received by the computer only when the user presses the button and shakes the ball tilt switch.
+Fixed hardware:
 
-In the code, it is written that when the potential of pin 5 and pin 7 changes, the keys of keyboard A and D will be entered into the computer. In addition, I set a button to prevent the user from mis-touching. When the user presses the button and shakes the ball tilt switch, the correct signal is entered.
-
-The next step is to fix the sensor into the model of a bracelet, here I choose to use a cardboard as the carrier of the device. After adjusting the orientation, you can paste the sensor on it.
+Cardboard was selected as the carrier of the bracelet device, and the sensor was fixed on the cardboard.
+After adjusting the orientation of the sensor, it was pasted onto the cardboard to complete the preliminary construction of the bracelet model
 
 ![74f2ad51afb56ff3bc9fe446216596a](https://github.com/user-attachments/assets/3f43ec08-b393-4ea3-9930-fd1ecf8b6eb6)
 
-In addition, we also need a simple feature page to display the motion data detected by the sensor. According to the prototype diagram made by Haige and I, Yuwei needs to build the main feature function page to display the motion data. The plan will calculate the number of keystrokes entered by the simulated keyboard as the number of steps of the user's movement and display it on the page.
+It is planned to present the motion data detected by the sensor on the page, and the number of keystrokes from the simulated keyboard input is calculated as the number of steps of the user and displayed on the feature function page. Yuwei will be responsible for building the core functionality of this page. This will enable the user to visually view the movement data and track the user's movement and exercise data.
 
 
 ![image](https://github.com/user-attachments/assets/7ec2f74a-fbb8-4703-bbcb-5cd11c18ec63)
@@ -74,9 +72,6 @@ In addition, we also need a simple feature page to display the motion data detec
 # Prototype drawing and style design ---- Haige Cao
 Prototype drawing and style design
 
-## Title 1
-
-## Title 2
 
 
 #  Yifei (Yves) Yang
@@ -95,7 +90,6 @@ Prototype drawing and style design
 
 # Function page construction and function implementation---- Yuwei Zhou
 
-## Title 1
 
 ## The Function Page Code
 
