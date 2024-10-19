@@ -4,7 +4,7 @@ Intial
 
 Analysis:
 
-1.Exercise habits and preferences:
+1. Exercise habits and preferences:
 
 Diversity in types of sports: respondent’s types of sports include running, swimming, yoga, and team sports. For example, some preferred social sports like basketball and Frisbee
 Solo vs. group sports: most respondents preferred to exercise alone because they can organise their own time and pace, but exercising with friends can increase fun and motivation
