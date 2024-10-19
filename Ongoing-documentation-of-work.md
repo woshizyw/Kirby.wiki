@@ -1,8 +1,6 @@
-# Ongoing documentation of work - Yifei(Yves) YANG & Yuwei ZHOU & Haige CAO & Yuming ZENG
+# Design Process Overview - Yifei(Yves) YANG & Yuwei ZHOU & Haige CAO & Yuming ZENG
 
-
-
-
+Done （The details are in the corresponding document）
 
 # The design and implementation process of physical interaction prototype --- Yuming Zeng 
 ## Design ideas
