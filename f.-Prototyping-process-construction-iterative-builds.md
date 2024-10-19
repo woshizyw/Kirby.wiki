@@ -38,7 +38,7 @@ After writing code into Arduino normally, the DFU mode can be entered by shortin
 
 sport watch (wearable device) arduino code [the arduino code](https://github.com/woshizyw/Kirby/blob/main/the%20watch.ino)
 
-![bb85e4577cfac5df6f08b3c5a7bc042](https://github.com/user-attachments/assets/15813658-c664-4682-aec1-c53c09bd962a)
+![c36d96ce3cc25e32674d668aa1f0bd9](https://github.com/user-attachments/assets/0d7ee4db-1b95-4e05-bad5-7fc7fbd7668e)
 
 Burn a HEX file of the keyboard to the Arduino in Flip and done.
 
