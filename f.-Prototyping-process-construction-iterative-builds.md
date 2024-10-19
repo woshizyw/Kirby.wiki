@@ -64,8 +64,6 @@ In addition, we also need a simple feature page to display the motion data detec
 ![image](https://github.com/user-attachments/assets/7ec2f74a-fbb8-4703-bbcb-5cd11c18ec63)
 
 
-![image](https://github.com/user-attachments/assets/7ec2f74a-fbb8-4703-bbcb-5cd11c18ec63)
-
 
 ## Physical device design and implementation Node 5
 In the previous stage, the detection function to detect the user's running action through the ball tilt switch has been designed. Feedback through user testing and stand up. Physical interaction needs to add more movement type detection, and two Arduino boards are used to realize the function, because the use of multiple Arduino boards is more consistent with the design concept of Social and Mobile of the course design goal.
