@@ -83,8 +83,9 @@ We also saw several unsuccessful efforts and unsolved challenges during the inve
 When combined, these results offer insightful information about how to create technological aids for motivating activity. Future designs must put a greater emphasis on catering to the unique demands of each user, and technology development ought to consider user privacy and information accuracy to make sure that users are not burdened more while adopting healthier behaviours.
 
 
-# Design Requirement ( Based on Primary User Research- Appendix 1) -Yifei (Yves)YANG
+# Design Requirement (Intial& Revised) -Yifei (Yves)YANG
 
+Intial 
 
 Analysis:
 
@@ -148,8 +149,52 @@ Goals and Expectations
 1. Demand from international students: Exercise apps in demand should provide personalised exercise recommendations and community support, considering the special circumstances of international students, such as academic pressure and time constraints.
 2. Exercise community: Respondents would like to be able to join the international student community through the app to share experiences, encourage each other and participate in group activities.
 
+Revised 
 
+Revised Design Requirements)
+1. Exercise habits and preferences
 
+Variety of sport types: The application should support a variety of sport types, covering e.g. running, swimming, yoga, team sports (e.g. basketball, frisbee, etc.). Users can choose different types of sports according to their personal preferences.
+Balance between solo and social sports: Most users prefer solo sports because they can arrange their own time and pace, but the app should encourage social sports to increase fun and motivation by exercising with friends or groups.
+2. Motivation for exercise
+
+Health and Stress Management: The app should emphasise the importance of exercise in reducing stress and maintaining health, and provide incentives related to health management (e.g. exercise reminders, progress tracking).
+Satisfaction of social needs: Through social interaction, the app can enhance users' motivation to exercise. Users can invite friends to exercise with them or share exercise results through the platform, gaining interaction and support from friends or social groups.
+3. Exercise-related app features
+
+Simplified Functions: Users feedback that they would like the app to have simple and intuitive functions, such as the ability to easily record exercise logs. Meanwhile, practical functions such as progress tracking, video instruction, and punch card rewards should be retained.
+Social Functions: The app should integrate social sharing functions, so that users can share their exercise progress and receive likes and comments through social platforms, and these social feedbacks can further enhance users' motivation to exercise.
+4. Exercise Barriers
+
+Time Management and Academic Stress: The app should have a smart scheduling function to help users find time for exercise in their busy study or work schedules. With the reminder function, the app can recommend appropriate exercise time to the user.
+Environmental factors: The app should incorporate local geography and weather information to help users choose the right type of exercise and venue. For example, for users in Brisbane, the app can recommend flat running routes or indoor sports venues.
+5. Social and gamification elements
+The effect of social interactions on motivation: The app should encourage users to increase their motivation to exercise through social interactions by providing features such as social challenges, friend interactions, likes, etc. Users can increase their participation by exercising with friends.
+Effectiveness of gamification incentives: The app should include gamification elements such as points, medals or virtual rewards to motivate users by completing exercise challenges. The app can also generate daily tasks based on users' exercise performance to encourage them to complete their goals.
+6. Special needs of international students
+
+Multi-language support and localisation: In order to accommodate international students who are not native English speakers, the app should provide multi-language support features. At the same time, it should recommend appropriate types of sports and social activities based on the user's cultural background to help them better adapt to the local sports culture.
+Sports venue information: The app should provide detailed information about sports venues, especially the opening hours and availability of campus facilities, to help users better schedule their sports.
+
+Inspiration for Improvement)
+Social interaction driven:
+Apps should integrate social features so that users can share their exercise data (e.g., steps, calories burned) in real time, receive encouragement through virtual interactions with friends or classmates, and initiate exercise challenges to add interest.
+Real-time feedback and motivation:
+The app should track the user's exercise data in real-time through smart devices and tell them how they are performing through a feedback mechanism. At the same time, users can set personalised exercise goals and receive real-time reminders to keep them on track. Likes and comments in social networks will further motivate them to keep exercising.
+Gamification elements of the app:
+Applications can introduce gamification elements in the form of points, medals or virtual rewards, where users are rewarded for completing exercise challenges. Additionally, the app can generate daily tasks based on the user's performance, encouraging them to complete the necessary amount of exercise.
+Mobile device integration:
+The app should support integration with devices such as smart bands and mobile phones to synchronise exercise data via Bluetooth or Wi-Fi. Based on this data, the app can generate personalised exercise recommendations for the user, including the best time, place and intensity to help the user better manage their time and maintain regular exercise.
+Language and cultural support:
+Apps designed for international students should have multi-language support and recommend the right type of exercise and social activities, such as team sports or individual sports, based on the user's cultural background to help them better adapt to the local sports atmosphere.
+
+Key Suggestions
+(Exercise Habits and Motivatio):
+Emphasising the importance of exercise in managing stress and maintaining health, the app should provide features that support users' mental relaxation and health management.
+Scheduling:
+Addressing the issue of academic stress and time management, the app should help users to organise exercise time according to study and work schedules.
+Social and Personalised Support:
+The app should provide personalised exercise advice and community support, specifically addressing the unique circumstances of international students, such as academic pressures and time constraints, to help them join the exercise community, share experiences and encourage each other.
 
 # The design and implementation process of physical interaction prototype is recorded --- Yuming Zeng 
 ## Physical device design and implementation Node 1
