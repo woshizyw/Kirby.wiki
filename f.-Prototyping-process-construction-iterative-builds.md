@@ -63,17 +63,39 @@ In addition, we also need a simple feature page to display the motion data detec
 
 ![image](https://github.com/user-attachments/assets/7ec2f74a-fbb8-4703-bbcb-5cd11c18ec63)
 
+# Function page construction and function implementation---- Yuwei Zhou
+## 1. Overall Design
+The website is an interactive platform focused on health and fitness, offering users the ability to easily track their exercise data, engage in social interactions, and participate in challenges. The site adopts a clean user interface with a consistent color scheme (primarily soft pink tones) to enhance the visual experience. The design includes a homepage, an activity page, a profile page, and an exercise-matching page, with a bottom navigation bar integrated into each page for seamless transitions.
 
-## Physical device design and implementation Node 5
-In the previous stage, the detection function to detect the user's running action through the ball tilt switch has been designed. Feedback through user testing and stand up. Physical interaction needs to add more movement type detection, and two Arduino boards are used to realize the function, because the use of multiple Arduino boards is more consistent with the design concept of Social and Mobile of the course design goal.
+## 2. Page Structure and Navigation
+### Homepage: The homepage provides users with daily statistics on calories burned, exercise duration, and distance covered. It also features recent user activity, similar to a social media feed. Users can create new posts, like, and comment on other users’ posts directly from the homepage.
 
-Therefore, I designed a new user interaction action detection: high leg lift. This new interaction is also designed to meet the needs of the user and serve as our support during the demonstration phase.
+### Activity Page: This page displays challenge activities and in-progress activities that users are participating in. Users can switch between viewing different activities using tabs. Each activity is displayed as a card, allowing users to join or view more details.
 
-Initially, we wanted to integrate the buttons in an environment, such as a high-priced board. When the user is doing a high leg lift, the number of leg lifts is recorded by touching this board. The image below is a good explanation of how this works.
+### Profile Page: Users can view their exercise statistics, and achievements, follow information, and save content on this page. It also provides quick access to other personal-related information, such as updates, collections, and plans.
 
-![a38072456cf2856d882bc722043bbf3](https://github.com/user-attachments/assets/df12d9c2-37e0-4d91-afbd-ff131d120f45)
+### Exercise Matching Page: This page offers a feature for users to match with others for exercising together. Users can choose from various exercise types and invite friends to join.
+
+### High Knee Record Page and Step Record Page: These pages are designed to record real-time high knee counts and steps during a competition, allowing users to compete against an opponent and view the results.
+
+## 3. Feature Implementation
+### Page Switching and Navigation: The website uses a bottom navigation bar for quick transitions between different pages. The icons in the navigation bar enlarge and brighten when hovered, providing interactive feedback to users.
+
+### Post Creation and Commenting: On the homepage, users can create new posts (including title and content) and comment on posts. The functionality is implemented using modal dialogues and overlay effects, ensuring a smooth user experience.
+
+### Activity Tracking and Switching: On the activity page, users can switch between tabs ("Challenge" or "In Progress") to view different activities. The relevant content is dynamically displayed based on user input.
+
+### Exercise Matching: On the exercise-matching page, users can select different types of exercises (e.g., running, kicking, swimming) and invite friends to join. Once the match is started, users are directed to the respective record page (e.g., step record or high knee record).
+
+### Real-time Data Updates: In the high knee and step record pages, keypress events trigger real-time updates of user and opponent counts. The results of the competition are displayed at the end of the session.
+
+## 4. Technical Implementation
+### HTML and CSS: The basic structure of the site is built using HTML, while CSS is used for styling and layout, including modals, card styles, navigation bars, hover effects, etc.
+
+### JavaScript: JavaScript is employed to enable interactive features between pages, such as dynamic content display, modal display and hiding, handling user input, and real-time display of competition results.
+
+### Responsive Design: The website uses relative width and height settings to achieve adaptability across different devices. The layout and font sizes of each page are optimized to ensure a good user experience on both mobile and desktop devices.
 
 
-**However, sensors fixed in the environment, do not conform to the concept of design. In particular, it does not fit with the design philosophy of Mobile.**
 
 
