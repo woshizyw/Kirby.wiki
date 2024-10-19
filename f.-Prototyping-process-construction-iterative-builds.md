@@ -62,3 +62,18 @@ In addition, we also need a simple feature page to display the motion data detec
 
 
 ![image](https://github.com/user-attachments/assets/7ec2f74a-fbb8-4703-bbcb-5cd11c18ec63)
+
+
+## Physical device design and implementation Node 5
+In the previous stage, the detection function to detect the user's running action through the ball tilt switch has been designed. Feedback through user testing and stand up. Physical interaction needs to add more movement type detection, and two Arduino boards are used to realize the function, because the use of multiple Arduino boards is more consistent with the design concept of Social and Mobile of the course design goal.
+
+Therefore, I designed a new user interaction action detection: high leg lift. This new interaction is also designed to meet the needs of the user and serve as our support during the demonstration phase.
+
+Initially, we wanted to integrate the buttons in an environment, such as a high-priced board. When the user is doing a high leg lift, the number of leg lifts is recorded by touching this board. The image below is a good explanation of how this works.
+
+![a38072456cf2856d882bc722043bbf3](https://github.com/user-attachments/assets/df12d9c2-37e0-4d91-afbd-ff131d120f45)
+
+
+**However, sensors fixed in the environment, do not conform to the concept of design. In particular, it does not fit with the design philosophy of Mobile.**
+
+
