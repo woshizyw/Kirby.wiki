@@ -77,14 +77,27 @@ Prototype drawing and style design
 
 ## Academic Paper and Secondary research
 
+Done
+
 ## Primary research activities
+
+Done
 
 ## Design requirements
 
+Done
+
 ## Evaluation
+
+Done
 
 ## Ethics analysis
 
+Done
+
+## Stand up feedback
+
+Done
 
 
 # Function page construction and function implementation---- Yuwei Zhou
