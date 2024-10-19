@@ -1,6 +1,6 @@
 Ethics analysis/discussion wiki page
 
-# Ethics Analysis & Discussion wiki page
+
 1. Security and Privacy of Data 
 
 The FITLINK project requires the collection, storing, and processing of user activity data (such as steps, heart rate, calories burnt, etc.) and social interaction data (such as friend interactions and challenge records). Although these data are essential for delivering individualised experiences and social interactions, they also bring up moral dilemmas about data security and privacy.
