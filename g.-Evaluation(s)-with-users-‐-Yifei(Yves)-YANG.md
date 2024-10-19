@@ -28,7 +28,7 @@ Through the above feedback, we have summarised the following areas for improveme
 Data Synchronisation Problems: Although the real-time exercise data feedback function has received positive comments, due to the delay problems encountered by some users, we plan to optimise the data synchronisation algorithm to ensure that the data, especially steps and heart rate, can be updated more quickly and accurately when users are exercising.
 User guidance and help tips: New users had some difficulty setting personalised goals, so we'll be adding more help tips, especially for first-time users, such as pop-ups or short tutorials to get them familiar with the interface.
 Enhancement of social functions: Users want more interaction in social groups. In the future, we will introduce real-time challenge progress updates and add member alerts so that users can instantly know the latest activities and members' progress in the group.
-Reward System Expansion: Based on user feedback, we plan to expand the content of the virtual prize mall by introducing more virtual goods and real-life redemption rewards to further motivate users to actively participate in sports an
+Reward System Expansion: Based on user feedback, we plan to expand the content of the virtual prize mall by introducing more virtual goods and real-life redemption rewards to further motivate users to actively participate in sports and complete challenges.
 
 
 ## Week 12 Final Evaluation
