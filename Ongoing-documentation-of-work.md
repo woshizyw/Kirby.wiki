@@ -77,27 +77,27 @@ Prototype drawing and style design
 
 ## Academic Paper and Secondary research
 
-Done
+Done （The details are in the corresponding document）
 
 ## Primary research activities
 
-Done
+Done （The details are in the corresponding document）
 
 ## Design requirements
 
-Done
+Done （The details are in the corresponding document）
 
 ## Evaluation
 
-Done
+Done （The details are in the corresponding document）
 
 ## Ethics analysis
 
-Done
+Done （The details are in the corresponding document）
 
 ## Stand up feedback
 
-Done
+Done （The details are in the corresponding document）
 
 
 # Function page construction and function implementation---- Yuwei Zhou
