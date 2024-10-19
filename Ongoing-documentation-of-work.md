@@ -79,7 +79,7 @@ Prototype drawing and style design
 ## Title 2
 
 
-#  Yves Yang
+#  Yifei (Yves) Yang
 
 ## Academic Paper and Secondary research
 
