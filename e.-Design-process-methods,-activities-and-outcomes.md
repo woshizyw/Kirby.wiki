@@ -66,7 +66,7 @@ By combining  mobile technology and wearable devices , FITLINK turns exercise in
 # Storyboard
 ![a15177b0ebacd8409edb861c849d5c4](https://github.com/user-attachments/assets/ee281632-4a0d-42e5-9501-ccd016dfd959)
 
-**Panel 1: Morning - Skipping the Gym   **
+**Panel 1: Morning - Skipping the Gym**
 -  Action:  Xiaoming wakes up feeling tired and unmotivated, despite planning to go to the gym. He thinks about running on the treadmill but decides against it, knowing the gym will be crowded and the equipment unfamiliar.  
 -  Emotion:  He feels frustrated with himself for not sticking to his workout plan and guilty for lacking discipline.  
 -  Contextual Factor:  Xiaoming’s dependence on gym facilities makes it difficult for him to stay consistent. He needs a flexible, engaging workout option that fits his lifestyle.
