@@ -64,5 +64,45 @@ In addition, we also need a simple feature page to display the motion data detec
 ![image](https://github.com/user-attachments/assets/7ec2f74a-fbb8-4703-bbcb-5cd11c18ec63)
 
 
+![image](https://github.com/user-attachments/assets/7ec2f74a-fbb8-4703-bbcb-5cd11c18ec63)
 
+
+## Physical device design and implementation Node 5
+In the previous stage, the detection function to detect the user's running action through the ball tilt switch has been designed. Feedback through user testing and stand up. Physical interaction needs to add more movement type detection, and two Arduino boards are used to realize the function, because the use of multiple Arduino boards is more consistent with the design concept of Social and Mobile of the course design goal.
+
+Therefore, I designed a new user interaction action detection: high leg lift. This new interaction is also designed to meet the needs of the user and serve as our support during the demonstration phase.
+
+Initially, we wanted to integrate the buttons in an environment, such as a high-priced board. When the user is doing a high leg lift, the number of leg lifts is recorded by touching this board. The image below is a good explanation of how this works.
+
+![a38072456cf2856d882bc722043bbf3](https://github.com/user-attachments/assets/df12d9c2-37e0-4d91-afbd-ff131d120f45)
+
+
+**However, sensors fixed in the environment, do not conform to the concept of design. In particular, it does not fit with the design philosophy of Mobile.**
+
+
+# Function page construction and function implementation---- Yuwei Zhou
+## 1. Overall Design
+The website is an interactive platform focused on health and fitness, offering users the ability to easily track their exercise data, engage in social interactions, and participate in challenges. The site adopts a clean user interface with a consistent color scheme (primarily soft pink tones) to enhance the visual experience. The design includes a homepage, an activity page, a profile page, and an exercise-matching page, with a bottom navigation bar integrated into each page for seamless transitions.
+
+## 2. Page Structure and Navigation
+### Homepage:
+The homepage provides users with daily statistics on calories burned, exercise duration, and distance covered. It also features recent user activity, similar to a social media feed. Users can create new posts, like, and comment on other users’ posts directly from the homepage.
+
+
+### Activity Page:
+This page displays challenge activities and in-progress activities that users are participating in. Users can switch between viewing different activities using tabs. Each activity is displayed as a card, allowing users to join or view more details.
+
+
+### Profile Page:
+Users can view their exercise statistics, and achievements, follow information, and save content on this page. It also provides quick access to other personal-related information, such as updates, collections, and plans.
+
+### Exercise Matching Page:
+This page offers a feature for users to match with others for exercising together. Users can choose from various exercise types and invite friends to join.
+
+### High Knee Record Page and Step Record Page:
+These pages are designed to record real-time high knee counts and steps during a competition, allowing users to compete against an opponent and view the results.
+
+## 3. Feature Implementation
+### Page Switching and Navigation:
+The website uses a bottom navigation bar for quick transitions between different pages. The icons in the navigation bar enla
 
