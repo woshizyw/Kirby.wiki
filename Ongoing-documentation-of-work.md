@@ -1,4 +1,4 @@
-# Design Process Overview - Yifei(Yves) YANG & 
+# Design Process Overview - Yifei(Yves) YANG & Yuwei ZHOU & Haige CAO & Yuming ZENG
 
 # Academic Papers and secondary research - Yifei (Yves) YANG
 Background
