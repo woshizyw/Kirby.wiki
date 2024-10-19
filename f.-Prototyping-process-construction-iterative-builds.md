@@ -42,6 +42,8 @@ sport watch (wearable device) arduino code [the arduino code](https://github.com
 
 Burn a HEX file of the keyboard to the Arduino in Flip and done.
 
+![fe1fe701188fbe57f9f2d2d7a98e75f](https://github.com/user-attachments/assets/c5e1ab17-a4af-4566-9b97-d99bea462b79)
+
 ![image](https://github.com/user-attachments/assets/159e3422-afb2-4613-b65a-8b56eeb97a3b)
 
 ![image](https://github.com/user-attachments/assets/e962c470-c934-42a5-8d88-f3e772e1361d)
