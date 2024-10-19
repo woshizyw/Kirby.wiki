@@ -1,3 +1,4 @@
+# Ideation
 Given that our project focuses on solving key challenges such as "dependence on gym facilities", "limited fitness partners", "boring single exercise" and "lack of motivation". We will focus on how to encourage young people to participate in fitness activities anytime and anywhere without relying on gym facilities.
 
 After the team brainstormed, various solutions were proposed and summarized as follows.
@@ -12,33 +13,82 @@ In our idea, users will randomly match with strangers in the challenge room. Unl
 This idea became the outline of the later prototype design, and we expect our project to motivate users through competition, companionship, and real-time data sharing. It not only encourages users to stay active, but also provides them with the opportunity to meet new friends, making exercise more attractive, interactive, and fun.
 
 Next, how should our prototype be realized?
+![cb8c2a3b050f6886918e845ff007fa3](https://github.com/user-attachments/assets/b08c54f9-a2a9-4dda-b2fc-f92b172d15f6)
 
 We began to think about this problem.
-![e36c6d40ffa3336c2eee1bbdf2f2757](https://github.com/user-attachments/assets/d3f75b10-d186-47ec-b374-d221b60236d8)
 
 We ultimately plan to use mobile technology and wearable devices to realize the functions and simulations of the prototype. Since the theme of our project focuses on "social fitness applications", the team finally named the project FITLINK.
 
 In order to better determine the prototype and functions of FITLINK, I portrayed the problem space and concepts in Storyboard and Scenario, so that team members can better understand the design concept of FITLINK and prepare for the simulation of the later prototype.
-![image](https://github.com/user-attachments/assets/ecb4f90d-a075-4582-8702-d73b60c67fe6)
 
-1. Xiaoming is a college student who works out regularly but struggles to maintain a consistent weekly routine. Today, as usual, he went to the gym to run on the treadmill, but…
+# User Scenario for FITLINK
 
-2. After just a few minutes, he couldn’t continue. He doesn’t have great self-discipline and often likes to slack off, so today he planned to leave early as well.
+**User: **Max, 21 years old, International Student and Fitness Beginner  
+**Context: **  
+Max is a 21-year-old international student adjusting to university life in Brisbane. Between attending lectures, working part-time, and managing coursework, he finds it hard to stay active. He’s new to fitness, unfamiliar with gym equipment, and feels self-conscious in crowded gyms. Max wants a flexible way to stay fit, preferably outside the gym, but struggles with motivation and finding workout companions.  
 
-3. During his break, Xiaoming started scrolling through his phone and came across an app called "FITLINK." The app claims to match users with others for synced workouts, which piqued his interest.
+**Scenario: A Day in Max’s Life**
+**Morning: Avoiding the Gym   **
+-  Action:  Max wakes up and thinks about going to the gym but decides against it. He remembers feeling overwhelmed by the equipment and crowded space during his last visit.  
+-  Contextual Details:  Max prefers workouts that fit his schedule and environment but finds himself dependent on the gym with no easy alternatives.  
+-  Problem:   Dependence on Gym Facilities   
+   The gym feels inconvenient, and Max needs more flexible workout options to stay active wherever he is.
 
-4. After downloading the app, Xiaoming found that FITLINK offers different workout modes and allows users to join timed workout rooms with strangers. Xiaoming chose the running mode and randomly picked a room with a user who had a cute avatar.
+**Afternoon: Struggling to Find a Workout Partner   **
+-  Action:  After class, Max considers exercising but feels discouraged knowing he’ll be doing it alone. He misses the social interaction he used to enjoy when playing sports with friends back home.  
+-  Contextual Details:  Max finds it harder to stay motivated without workout companions. He wants to meet new fitness partners but doesn’t know how.  
+-  Problem:   Limited Fitness Partners   
+   Exercising alone feels boring and demotivating. Max needs a way to connect with others for companionship and encouragement.
 
-5. In this room, Xiaoming met the host, Rose. Rose told him that the race was about to begin, and they were going to have a 30-minute running competition.
+**Evening: Bored with Solo Workouts   **
+-  Action:  Max tries doing an at-home workout, but after a few minutes, he loses interest. He finds the repetition dull and misses the variety and excitement of group sports.  
+-  Contextual Details:  Max wants to engage in diverse activities like cycling or basketball, but his solo routines lack the variety he craves.  
+-  Problem:   Boring Single Exercise   
+   Repetitive solo workouts feel monotonous. Max needs diverse, interactive activities to stay engaged.
 
-6. Seeing that Xiaoming was a new user, Rose briefly explained the room’s features. In this room, they could see the countdown timer for the race, and the screen would sync their workout data (such as average speed).
+**Night: Lacking Motivation to Stick with Exercise   **
+-  Action:  Despite planning to exercise, Max spends his evening scrolling through social media. He wants to stay active but finds it hard to commit without external motivation or accountability.  
+-  Contextual Details:  Even when he sets reminders to work out, Max often ignores them, feeling unmotivated to exercise alone.  
+-  Problem:   Lack of Motivation   
+   Max needs engaging social features and real-time challenges to stay motivated and accountable.
 
-7. During the competition, Xiaoming noticed that Rose was always faster than him, which fueled his competitive spirit.
+**Reflection and Link to the Problem Space**
+Max’s scenario illustrates the key challenges of  dependence on gym facilities, limited workout companions, boring solo routines, and a lack of motivation . Current fitness options don’t address these barriers, leaving fitness beginners like Max feeling disconnected and unmotivated.  
 
-8. Before he realized it, the 30 minutes were over, but Xiaoming ended up losing to Rose, a girl! He couldn’t believe it.
+FITLINK aims to solve these problems by providing:  
+-  Flexible workouts beyond the gym   
+-  Random matching with fitness partners   
+-  Interactive challenges with real-time data   
+-  Gamified rewards and social features   
 
-9. After the race, while chatting with Rose, she suggested adding Xiaoming as a friend, which made him very happy. 
+By combining  mobile technology and wearable devices , FITLINK turns exercise into a  social, competitive, and engaging experience . This encourages users like Max to stay active, meet new people, and maintain long-term fitness habits.
 
-Xiaoming decided to invite more friends to try FITLINK in the future because, with FITLINK, working out was no longer a solitary activity. He could enjoy more companionship and fun during his workouts.
+# Storyboard
+![a15177b0ebacd8409edb861c849d5c4](https://github.com/user-attachments/assets/ee281632-4a0d-42e5-9501-ccd016dfd959)
 
-In short, the project focuses on "social fitness applications", integrating mobile application technology and wearable devices to encourage young people to exercise. FITLINK combines social interaction with exercise, allowing users to join or create custom fitness rooms where they can synchronize physical activities with others. The target users are those who are interested in fitness but lack continuous motivation and seek social connections during exercise.
+**Panel 1: Morning - Skipping the Gym   **
+-  Action:  Xiaoming wakes up feeling tired and unmotivated, despite planning to go to the gym. He thinks about running on the treadmill but decides against it, knowing the gym will be crowded and the equipment unfamiliar.  
+-  Emotion:  He feels frustrated with himself for not sticking to his workout plan and guilty for lacking discipline.  
+-  Contextual Factor:  Xiaoming’s dependence on gym facilities makes it difficult for him to stay consistent. He needs a flexible, engaging workout option that fits his lifestyle.
+
+**Panel 2: Afternoon - Discovering FITLINK   **
+-  Action:  During a study break, Xiaoming scrolls through his phone and discovers a new app called  "FITLINK."  The app promises social workouts and matches users for synchronized challenges, which sparks his curiosity.  
+-  Emotion:  Xiaoming feels intrigued and hopeful that this app could make exercising more enjoyable.  
+-  Contextual Factor:  The lack of workout companions has left him feeling bored with solo workouts. FITLINK offers the promise of new connections and shared activities.
+  
+**Panel 3: Entering the Challenge Room   **
+-  Action:  Xiaoming downloads the app, explores the different workout modes, and joins a  random running room  hosted by a user named Rose, who has a cute avatar.  
+-  Emotion:  He feels excited but nervous about joining a challenge with a stranger.  
+-  Contextual Factor:  The random matching feature gives Xiaoming an opportunity to meet new fitness enthusiasts while turning his workout into a fun, competitive experience.
+
+**Panel 4: Competing with Rose   **
+-  Action:  Rose welcomes Xiaoming and explains the room’s features. The  30-minute running competition  begins, with both users' workout data (like average speed) visible in real-time. As they run, Xiaoming notices that Rose is faster, which ignites his competitive spirit.  
+-  Emotion:  He feels motivated by the challenge and determined to keep up.  
+-  Contextual Factor:  Seeing real-time workout data and racing against someone else transforms a boring solo workout into an exciting, social experience.
+
+**Panel 5: Post-Workout Chat and Reflection **  
+-  Action:  Although Xiaoming loses to Rose, he feels surprisingly happy. They chat briefly, and Rose suggests adding him as a friend, which makes Xiaoming feel connected and encouraged.  
+-  Emotion:  Xiaoming feels joyful and satisfied, realizing that he enjoyed the workout despite losing.  
+-  Contextual Factor:  The social interaction motivates Xiaoming to work out more regularly. He reflects on how FITLINK has turned exercise into a fun, social activity, and he plans to invite his other friends to join.
+
+In short, FITLINK focuses on "social fitness applications", integrating mobile application technology and wearable devices to encourage young people to exercise. FITLINK combines social interaction with exercise, allowing users to join or create custom fitness rooms where they can synchronize physical activities with others. The target users are those who are interested in fitness but lack continuous motivation and seek social connections during exercise.
