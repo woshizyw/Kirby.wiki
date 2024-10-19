@@ -1,1 +1,1 @@
-Team 13 Kirdy
+Team Kirdy DECO 3500 2024 s2
