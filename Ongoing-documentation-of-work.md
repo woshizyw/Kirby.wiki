@@ -6,8 +6,7 @@
 
 # The design and implementation process of physical interaction prototype --- Yuming Zeng 
 ## Design ideas
-Based on the user requirements analysis and the positioning of the problem space, I drew a schematic of the initial physical prototype interaction.
-![5a8a62a932e91875d77c2debf209d18](https://github.com/user-attachments/assets/6c2f971c-0da3-4f99-a08e-b7798501ccfb)
+Users need to use wearable devices to record motion data in real time. When the user matches and exercises with strangers in the app, the wearable device needs to receive motion signals and display these signals on the screen, so as to carry out a small race between users.
 
 ## Physical device Functional splitting
 The design task is the need to use user movement data of each other as a competition through the recording of wearable devices, as a method for users to motivate each other to move together and accompany the movement.
