@@ -1,1 +1,0 @@
-Design process methods, activities and outcomes
