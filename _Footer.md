@@ -1,1 +1,1 @@
-no picture
+Team 13 Kirdy
