@@ -3,10 +3,10 @@
 
 Ethical Consideration: Designers must prioritize user privacy, especially when handling sensitive health data.
 
-Potential Risks: With extensive use, there's an increased risk of data breaches or misuse of personal information.
+Potential Risks: With extensive use, there's an increased risk of data breaches or misuse of personal information.
 
 Recommendations:
-Privacy by Design: Incorporate privacy safeguards from the beginning, ensuring data minimization, anonymization, and robust security measures citeturn0search67.
+Privacy by Design: Incorporate privacy safeguards from the beginning, ensuring data minimization, anonymization, and robust security measures citeturn0search67 .
 User Consent:Obtain explicit, informed consent for data collection and sharing, allowing users to opt-out or modify their preferences easily citeturn0search22.
 
 2. User Autonomy and Manipulation
