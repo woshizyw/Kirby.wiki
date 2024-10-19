@@ -1,7 +1,7 @@
 
 1. Data Privacy and Security
 
-Ethical Consideration: Designers must prioritize user privacy, especially when handling sensitive health data.
+Ethical Consideration: Designers must prioritize user privacy, especially when handling sensitive health data.
 
 Potential Risks: With extensive use, there's an increased risk of data breaches or misuse of personal information.
 
