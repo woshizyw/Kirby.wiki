@@ -23,39 +23,40 @@ In order to better determine the prototype and functions of FITLINK, I portrayed
 
 # User Scenario for FITLINK
 
-**User:**Max, 21 years old, International Student and Fitness Beginner  
+**User:**
+Xiaoming, 21 years old, International Student and Fitness Beginner  
 **Context:**  
-Max is a 21-year-old international student adjusting to university life in Brisbane. Between attending lectures, working part-time, and managing coursework, he finds it hard to stay active. He’s new to fitness, unfamiliar with gym equipment, and feels self-conscious in crowded gyms. Max wants a flexible way to stay fit, preferably outside the gym, but struggles with motivation and finding workout companions.  
+Xiaoming is a 21-year-old international student adjusting to university life in Brisbane. Between attending lectures, working part-time, and managing coursework, he finds it hard to stay active. He’s new to fitness, unfamiliar with gym equipment, and feels self-conscious in crowded gyms. Xiaoming wants a flexible way to stay fit, preferably outside the gym, but struggles with motivation and finding workout companions.  
 
-**Scenario: A Day in Max’s Life**
+**Scenario: A Day in Xiaoming’s Life**
 
 **Morning: Avoiding the Gym**
--  Action:  Max wakes up and thinks about going to the gym but decides against it. He remembers feeling overwhelmed by the equipment and crowded space during his last visit.  
--  Contextual Details:  Max prefers workouts that fit his schedule and environment but finds himself dependent on the gym with no easy alternatives.  
+-  Action:  Xiaoming wakes up and thinks about going to the gym but decides against it. He remembers feeling overwhelmed by the equipment and crowded space during his last visit.  
+-  Contextual Details:  Xiaoming prefers workouts that fit his schedule and environment but finds himself dependent on the gym with no easy alternatives.  
 -  Problem:   Dependence on Gym Facilities   
-   The gym feels inconvenient, and Max needs more flexible workout options to stay active wherever he is.
+   The gym feels inconvenient, and Xiaoming needs more flexible workout options to stay active wherever he is.
 
 **Afternoon: Struggling to Find a Workout Partner**
--  Action:  After class, Max considers exercising but feels discouraged knowing he’ll be doing it alone. He misses the social interaction he used to enjoy when playing sports with friends back home.  
--  Contextual Details:  Max finds it harder to stay motivated without workout companions. He wants to meet new fitness partners but doesn’t know how.  
+-  Action:  After class, Xiaoming considers exercising but feels discouraged knowing he’ll be doing it alone. He misses the social interaction he used to enjoy when playing sports with friends back home.  
+-  Contextual Details:  Xiaoming finds it harder to stay motivated without workout companions. He wants to meet new fitness partners but doesn’t know how.  
 -  Problem:   Limited Fitness Partners   
-   Exercising alone feels boring and demotivating. Max needs a way to connect with others for companionship and encouragement.
+   Exercising alone feels boring and demotivating. Xiaoming needs a way to connect with others for companionship and encouragement.
 
 **Evening: Bored with Solo Workouts**
--  Action:  Max tries doing an at-home workout, but after a few minutes, he loses interest. He finds the repetition dull and misses the variety and excitement of group sports.  
--  Contextual Details:  Max wants to engage in diverse activities like cycling or basketball, but his solo routines lack the variety he craves.  
+-  Action:  Xiaoming tries doing an at-home workout, but after a few minutes, he loses interest. He finds the repetition dull and misses the variety and excitement of group sports.  
+-  Contextual Details:  Xiaoming wants to engage in diverse activities like cycling or basketball, but his solo routines lack the variety he craves.  
 -  Problem:   Boring Single Exercise   
-   Repetitive solo workouts feel monotonous. Max needs diverse, interactive activities to stay engaged.
+   Repetitive solo workouts feel monotonous. Xiaoming needs diverse, interactive activities to stay engaged.
 
 **Night: Lacking Motivation to Stick with Exercise**
--  Action:  Despite planning to exercise, Max spends his evening scrolling through social media. He wants to stay active but finds it hard to commit without external motivation or accountability.  
+-  Action:  Despite planning to exercise, Xiaoming spends his evening scrolling through social media. He wants to stay active but finds it hard to commit without external motivation or accountability.  
 -  Contextual Details:  Even when he sets reminders to work out, Max often ignores them, feeling unmotivated to exercise alone.  
 -  Problem:   Lack of Motivation   
-   Max needs engaging social features and real-time challenges to stay motivated and accountable.
+   Xiaoming needs engaging social features and real-time challenges to stay motivated and accountable.
 
 **Reflection and Link to the Problem Space**
 
-Max’s scenario illustrates the key challenges of  dependence on gym facilities, limited workout companions, boring solo routines, and a lack of motivation . Current fitness options don’t address these barriers, leaving fitness beginners like Max feeling disconnected and unmotivated.  
+Xiaoming’s scenario illustrates the key challenges of  dependence on gym facilities, limited workout companions, boring solo routines, and a lack of motivation . Current fitness options don’t address these barriers, leaving fitness beginners like Max feeling disconnected and unmotivated.  
 
 FITLINK aims to solve these problems by providing:  
 -  Flexible workouts beyond the gym   
@@ -63,7 +64,7 @@ FITLINK aims to solve these problems by providing:
 -  Interactive challenges with real-time data   
 -  Gamified rewards and social features   
 
-By combining  mobile technology and wearable devices , FITLINK turns exercise into a  social, competitive, and engaging experience . This encourages users like Max to stay active, meet new people, and maintain long-term fitness habits.
+By combining  mobile technology and wearable devices , FITLINK turns exercise into a  social, competitive, and engaging experience . This encourages users like Xiaoming to stay active, meet new people, and maintain long-term fitness habits.
 
 # Storyboard
 ![a15177b0ebacd8409edb861c849d5c4](https://github.com/user-attachments/assets/ee281632-4a0d-42e5-9501-ccd016dfd959)
