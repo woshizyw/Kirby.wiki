@@ -88,7 +88,7 @@ The picture below is the layout and setup of the upgraded physical prototype.
 ![1595da7ac137fd2b8be5da64a9f6957](https://github.com/user-attachments/assets/5c2bcac4-3df2-4da4-aaac-96f960a57d12)
 ![f38024a080fcf3c1ecf81b6d6637de4](https://github.com/user-attachments/assets/15db16e7-c21e-48ae-9b4d-53a6ab1e7afa)
 
-In the integrated physical prototype, PIN 7 needs to be connected to port 7 of the Arduino, the positive electrode is connected to the 3.3v power supply, the GND is connected to the negative electrode, and the pin on the button is connected to straight 5. A 1K ohm resistor is connected at the negative end of the sensor. The physical interaction device will work.
+In the deployment of the Arduino board, the ball tilt switch was connected between the positive terminal of the power supply and the anti-mis-touch button. One of the pins of the union button is connected to the finger Pin7. The two ends of the other button are connected to the positive electrode and GND, and the upper end is connected to Pin5. In the code, the potential changes of Pin7 and Pin5 are judged to transmit communication to the computer. Two Arduino boards are connected to the computer via USB cables. On the web page, the browser will record and display the user's movement data through the signals transmitted from the Arduino.
 
 At this point, the design, implementation and upgrade of the physical prototype have all been completed. The physical prototype is correctly connected to the Arduino, and connected to the computer through the USB port of the Arduino board, the interaction of the functional prototype can be realized.
 
