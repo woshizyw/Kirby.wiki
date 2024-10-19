@@ -24,7 +24,7 @@ A ball tilt switch can be used as a detection of the motion state.
 ## To achieve communication with the computer
 Through the ball tilt switch, the motion state is obtained.
 
-![a5790a81bc83d882b6c737dee28a8d0](https://github.com/user-attachments/assets/7d4496e7-0f24-44ed-b26d-ff344be4d07a)
+![1b766823c5a74c848bfdc83c6801aa6](https://github.com/user-attachments/assets/7d7782c2-d372-44ea-9e38-eab0efda77bd)
 
 
 I will use the method of burning Arduino for the communication between hardware. I refer to the tutorial below to provide ideas for my implementation.
