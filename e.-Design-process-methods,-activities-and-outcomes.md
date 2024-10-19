@@ -71,7 +71,7 @@ By combining  mobile technology and wearable devices , FITLINK turns exercise in
 -  Emotion:  He feels frustrated with himself for not sticking to his workout plan and guilty for lacking discipline.  
 -  Contextual Factor:  Xiaoming’s dependence on gym facilities makes it difficult for him to stay consistent. He needs a flexible, engaging workout option that fits his lifestyle.
 
-**Panel 2: Afternoon - Discovering FITLINK   **
+**Panel 2: Afternoon - Discovering FITLINK**
 -  Action:  During a study break, Xiaoming scrolls through his phone and discovers a new app called  "FITLINK."  The app promises social workouts and matches users for synchronized challenges, which sparks his curiosity.  
 -  Emotion:  Xiaoming feels intrigued and hopeful that this app could make exercising more enjoyable.  
 -  Contextual Factor:  The lack of workout companions has left him feeling bored with solo workouts. FITLINK offers the promise of new connections and shared activities.
