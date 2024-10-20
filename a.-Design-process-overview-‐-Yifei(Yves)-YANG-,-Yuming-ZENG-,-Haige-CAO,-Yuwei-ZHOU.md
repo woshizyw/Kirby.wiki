@@ -50,7 +50,19 @@ The design process began with observations, interviews, and cultural probes to u
 * Boring Solo Routines: Repetitive exercises lead to boredom and inconsistency.
 * Lack of Motivation: Without social support, long-term fitness habits are hard to build.
 ## 4.2 Design: Creating FITLINK
-To address these challenges, the team developed FITLINK, a social fitness app inspired by WeChat’s “Shake” function. The app offers random matchmaking in custom challenge rooms with real-time data synchronization for friendly competition. Leaderboards and progress logs gamify the experience, promoting engagement through companionship and accountability. The team used scenarios and storyboards to further refine the concept.
+Persona Identity
+
+![1729403326412](https://github.com/user-attachments/assets/29020448-4ae0-4a05-8060-07e37b7a14ec)
+
+Storyboard
+
+![a15177b0ebacd8409edb861c849d5c4](https://github.com/user-attachments/assets/3a260e42-5500-457e-a933-0c60fc4072dd)
+
+To address these challenges, the team developed FITLINK, a social fitness app inspired by WeChat’s “Shake” function. The app offers random matchmaking in custom challenge rooms with real-time data synchronization for friendly competition. Leaderboards and progress logs gamify the experience, promoting engagement through companionship and accountability. 
+
+Interface Design - High Fidelity Mockup
+![de4a3bc6bbac221234ff0c282cf8d4b](https://github.com/user-attachments/assets/d2a1c34b-bb27-4795-a5e9-84474ca582bf)
+
 ## 4.3 User Testing and Iterative Improvements
 User testing provided key insights, leading to improvements such as:
 Enhanced social challenges for group competitions.
