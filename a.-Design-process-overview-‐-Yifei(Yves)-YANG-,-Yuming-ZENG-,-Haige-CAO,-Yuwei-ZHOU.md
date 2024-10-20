@@ -24,7 +24,6 @@ How to use the application
 * Exercise Mode: Select an activity type and start a session to track progress/compete. 
 
 Hardware Demonstration(Arduino)
-
 ![image](https://github.com/user-attachments/assets/25b79888-06c7-44df-b8f9-e8fac1b48f55)
 
 How to Use the Hardware
@@ -32,7 +31,6 @@ How to Use the Hardware
 * High Kick Counter: In the high kick interface, touch the button on the bracelet to record the user's high lift score. Use the ‘End’ button to end the session and display the results.
 
 Hardware Demonstration Description
-
 ![image](https://github.com/user-attachments/assets/72fac30a-31f3-4866-8148-29a75f5d9146)
 
 # 3. Problem Space
@@ -51,11 +49,9 @@ The design process began with observations, interviews, and cultural probes to u
 * Lack of Motivation: Without social support, long-term fitness habits are hard to build.
 ## 4.2 Design: Creating FITLINK
 Persona Identity
-
 ![1729403326412](https://github.com/user-attachments/assets/29020448-4ae0-4a05-8060-07e37b7a14ec)
 
 Storyboard
-
 ![a15177b0ebacd8409edb861c849d5c4](https://github.com/user-attachments/assets/3a260e42-5500-457e-a933-0c60fc4072dd)
 
 To address these challenges, the team developed FITLINK, a social fitness app inspired by WeChat’s “Shake” function. The app offers random matchmaking in custom challenge rooms with real-time data synchronization for friendly competition. Leaderboards and progress logs gamify the experience, promoting engagement through companionship and accountability. 
