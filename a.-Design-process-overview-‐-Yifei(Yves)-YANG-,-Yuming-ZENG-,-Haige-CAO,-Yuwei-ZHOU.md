@@ -36,11 +36,12 @@ Hardware Demonstration Description
 ![image](https://github.com/user-attachments/assets/72fac30a-31f3-4866-8148-29a75f5d9146)
 
 # 3. Problem Space
-Many university students and fitness beginners struggle to maintain consistent exercise habits due to academic pressure, irregular schedules, and limited workout companions. They prefer flexible exercise options beyond gym settings but lack the motivation and social interaction to stay engaged.
+To define the project’s problem space, we first focused on researching the exercise behavior of university students. Studies show that many students struggle to maintain consistent workout routines due to **academic pressure, irregular schedules**, and a **lack of workout companions**. They prefer **flexible exercise options beyond gyms**, but often lack the **motivation and social interaction** needed to stay engaged. 
 
-This project explores how technology can promote behavioral change in exercise. Social media platforms and gamified designs show potential in fostering healthy habits, though sustaining user engagement remains challenging (Duro et al., 2019). Social platforms offer support but require balancing privacy and information accuracy (Perez & Sokolova, 2023). Community structure and interaction patterns significantly affect platform effectiveness.
+Research indicates that **social media platforms** and **gamified designs** show potential in promoting healthy habits, though **maintaining engagement** remains a challenge (Duro et al., 2019). Many fitness apps have adopted gamified tools, such as **idle games** that use **Pushing and Pulling Mechanisms (PPMs)** to encourage frequent participation. However, current health technologies still struggle to provide **personalized recommendations** (Agapie et al., 2018).
 
-Gamified tools like idle games with Pushing and Pulling Mechanisms (PPMs) have shown success in driving brief, frequent engagement (Leveraging Idle Games..., n.d.). However, current health technologies struggle to deliver personalized advice that aligns with user needs (Agapie et al., 2018). Ensuring privacy while supporting behavior change is essential.
+Guided by these insights, FITLINK aims to offer **flexible, social fitness experiences**, **personalized support**, and **gamified incentives**, while strictly adhering to **privacy protection** and **data accuracy** principles (Perez & Sokolova, 2023) to foster lasting motivation and sustainable fitness habits for users.
+
 # 4. Design Process
 ## 4.1 Research: Identifying User Needs
 The design process began with observations, interviews, and cultural probes to uncover challenges young people and international students face in staying active. 
