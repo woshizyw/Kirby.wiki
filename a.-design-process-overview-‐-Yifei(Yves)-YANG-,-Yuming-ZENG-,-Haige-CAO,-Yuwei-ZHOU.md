@@ -72,7 +72,9 @@ Realize the design of the web pages/ function/ data collection (observation, int
 
 Yuming ZENG
 Function design/Prototype design(Arduino)/Data collection (observation, interview)/Physical prototype implementation/Prototype presentation/Code development
-References
+
+
+# References
 Agapie, E., Chinh, B., Pina, L. R., Oviedo, D., Welsh, M. C., Hsieh, G., & Munson, S. (2018). Crowdsourcing exercise plans aligned with expert guidelines and everyday constraints. Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems, 1–13.[ https://doi.org/10.1145/3173574.3173898](https://doi.org/10.1145/3173574.3173898)
 Duro, L., Campos, P. F., Romão, T., & Karapanos, E. (2019). How do motivational text messages impact motivation to exercise? Implications for the design of activity trackers. Proceedings of the 13th Biannual Conference of the Italian SIGCHI Chapter: Designing the next Interaction, 1–10.[ https://doi.org/10.1145/3351995.3352043](https://doi.org/10.1145/3351995.3352043)
 Leveraging idle games to incentivize intermittent and frequent practice of deep breathing | Proceedings of the CHI Conference on Human Factors in Computing Systems. (n.d.). Retrieved August 9, 2024, from https://doi.org/10.1145/3613904.3642430
