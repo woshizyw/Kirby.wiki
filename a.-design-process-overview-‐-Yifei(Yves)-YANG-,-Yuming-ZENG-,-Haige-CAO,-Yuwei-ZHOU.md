@@ -79,16 +79,16 @@ Learning curve challenges for gamified features.
 FITLINK integrates Social Interaction Theory to emphasize the role of connections in boosting motivation and Gamification Theory to demonstrate how rewards foster long-term engagement.
 # 5. Individual contribution
 Yves YANG 
-Academic Paper and Secondary research /Primary research activities (Culture Probes, Interview, Observation) /Design process overview/Design requirements /Evaluation(Including interview) /Ethics analysis /Stand up feedback.
+Academic Paper and Secondary research /Primary research activities (Culture Probes, Interview, Observation) /Design process overview/Design requirements /Evaluation(Including interview) /Ethics analysis /Stand up feedback/ Ethics consideration.
 
 Haige CAO
-Primary design activities (Problem space, Ideation, Prototype Function, Storyboard, Scenario)/High-fidelity prototypes and motion prototypes implementation(Figma)/Make poster/Data collection(interview)
+Primary design activities (Problem space, Ideation, Prototype Function, Storyboard, Scenario)/High-fidelity prototypes and motion prototypes implementation(Figma)/Make poster/Data collection(interview)/ Ethics consideration
 
 Yuwei ZHOU
 Realize the design of the web pages/ function/ data collection (observation, interview)/ Ethics consideration.
 
 Yuming ZENG
-Function design/Prototype design(Arduino)/Data collection (observation, interview)/Physical prototype implementation/Prototype presentation/Code development
+Function design/Prototype design(Arduino)/Data collection (observation, interview)/Physical prototype implementation/Prototype presentation/Code development/ Ethics consideration
 
 
 # References
