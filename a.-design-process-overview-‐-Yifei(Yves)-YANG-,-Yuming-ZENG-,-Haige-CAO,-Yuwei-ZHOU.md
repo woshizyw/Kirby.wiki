@@ -11,7 +11,7 @@ https://www.figma.com/proto/hvmhCLvnmRnQYwoOtzMzWr/3500?node-id=6-2857&node-type
 # 2. Prototype Deployment Instructions
 Brief: FITLINK is a hybrid software and hardware application designed specifically for university fitness beginners, aiming to overcome their dependence on gyms. By offering challenge rooms where users can initiate fitness activities anytime, anywhere, FITLINK encourages them to break free from the limitations of equipment and professional knowledge, actively engaging in partner workouts to enhance their exercise experience and motivation.
 
-How to deploy the application
+Website Simulation Application
 * The codebase has been uploaded to GitHub named ‘final’.
 * Clone the repository to your local machine.
 * Ensure you have a compatible browser to run the HTML files locally.
@@ -23,7 +23,7 @@ How to use the application
 * Profile Page: View personal fitness data, updates, collections, activity plans, and achievements. 
 * Exercise Mode: Select an activity type and start a session to track progress/compete. 
 
-Hardware Demonstration
+Hardware Demonstration(Arduino)
 
 ![image](https://github.com/user-attachments/assets/25b79888-06c7-44df-b8f9-e8fac1b48f55)
 
