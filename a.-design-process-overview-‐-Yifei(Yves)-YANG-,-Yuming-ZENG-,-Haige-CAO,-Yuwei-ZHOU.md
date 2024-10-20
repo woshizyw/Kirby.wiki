@@ -76,6 +76,10 @@ Function design/Prototype design(Arduino)/Data collection (observation, intervie
 
 # References
 Agapie, E., Chinh, B., Pina, L. R., Oviedo, D., Welsh, M. C., Hsieh, G., & Munson, S. (2018). Crowdsourcing exercise plans aligned with expert guidelines and everyday constraints. Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems, 1–13.[ https://doi.org/10.1145/3173574.3173898](https://doi.org/10.1145/3173574.3173898)
+
+
 Duro, L., Campos, P. F., Romão, T., & Karapanos, E. (2019). How do motivational text messages impact motivation to exercise? Implications for the design of activity trackers. Proceedings of the 13th Biannual Conference of the Italian SIGCHI Chapter: Designing the next Interaction, 1–10.[ https://doi.org/10.1145/3351995.3352043](https://doi.org/10.1145/3351995.3352043)
 Leveraging idle games to incentivize intermittent and frequent practice of deep breathing | Proceedings of the CHI Conference on Human Factors in Computing Systems. (n.d.). Retrieved August 9, 2024, from https://doi.org/10.1145/3613904.3642430
+
+
 Perez, C., & Sokolova, K. (2023). Is there a community of French fitness influencers on YouTube? A social network analysis approach to YouTube engagement. Proceedings of the 10th Multidisciplinary International Social Networks Conference, 13–19.[ https://doi.org/10.1145/3624875.3624878](https://doi.org/10.1145/3624875.3624878)
