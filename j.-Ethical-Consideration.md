@@ -1,6 +1,17 @@
 # 1. THE CURRENT SITUATION IS...
+International students often face challenges in maintaining exercise habits in new environments, mainly due to academic pressure, poor time management, and cultural differences. Existing sports apps and social platforms, although widely used, often fail to provide adequate incentives due to a lack of consideration of the specific needs of international students. Social isolation and language barriers further hinder their motivation to exercise. Therefore, it has become important to design more targeted social and mobile technology solutions for international students.
 
 # 2. THE STAKEHOLDERS ARE...
+## International students (primary user group) :
+They were the core users of the project and the goal of the study was to help them improve their motivation to exercise. The design and solutions of the program directly impact their exercise experience, health, and social engagement.
+## Universities and student Support Services:
+These institutions are responsible for the health, adjustment, and overall quality of life of international students and may be interested in how to help students integrate into campus life and improve health.
+## Technical Developers and Designers:
+Technical people who develop and design social and mobile applications, who need to understand the needs of users and design sports motivation tools suitable for international students to use.
+## Sports and Fitness Institutions:
+Responsible for providing fitness facilities and sports services on campus, they may be interested in how to attract international students to participate in more sports activities.
+## Researchers and scholars:
+Researchers in the fields of health management, exercise science, and user experience design who may be interested in the research results of the project in order to advance the development of related fields.
 
 # 3. OUR DESIGN INTENTIONS ARE...
 
