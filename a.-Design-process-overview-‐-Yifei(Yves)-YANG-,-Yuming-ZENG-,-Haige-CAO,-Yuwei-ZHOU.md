@@ -36,11 +36,11 @@ Hardware Demonstration Description
 ![image](https://github.com/user-attachments/assets/72fac30a-31f3-4866-8148-29a75f5d9146)
 
 # 3. Problem Space
-To define the project’s problem space, we first focused on researching the exercise behavior of university students. Studies show that many students struggle to maintain consistent workout routines due to **academic pressure, irregular schedules**, and a **lack of workout companions**. They prefer **flexible exercise options beyond gyms**, but often lack the **motivation and social interaction** needed to stay engaged. 
+To define the project’s problem space, we researched university students' exercise behaviors. Studies show that many struggle with consistent workouts due to academic pressure, irregular schedules, and a lack of workout companions. They prefer flexible workouts beyond gyms but often lack motivation and social interaction to stay engaged.
 
-Research indicates that **social media platforms** and **gamified designs** show potential in promoting healthy habits, though **maintaining engagement** remains a challenge (Duro et al., 2019). Many fitness apps have adopted gamified tools, such as **idle games** that use **Pushing and Pulling Mechanisms (PPMs)** to encourage frequent participation. However, current health technologies still struggle to provide **personalized recommendations** (Agapie et al., 2018).
+Research highlights the potential of social media platforms and gamified designs in promoting healthy habits, though maintaining engagement remains challenging (Duro et al., 2019). Many fitness apps use idle games with Pushing and Pulling Mechanisms (PPMs) to encourage participation, but they often lack personalized recommendations (Agapie et al., 2018).
 
-Guided by these insights, FITLINK aims to offer **flexible, social fitness experiences**, **personalized support**, and **gamified incentives**, while strictly adhering to **privacy protection** and **data accuracy** principles (Perez & Sokolova, 2023) to foster lasting motivation and sustainable fitness habits for users.
+FITLINK aims to offer flexible, social fitness experiences, personalized support, and gamified incentives, while ensuring privacy protection and data accuracy (Perez & Sokolova, 2023) to build lasting motivation and sustainable fitness habits.
 
 # 4. Design Process
 ## 4.1 Research: Identifying User Needs
