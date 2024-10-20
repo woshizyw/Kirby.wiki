@@ -1,6 +1,7 @@
 # 1. Poster & Promotional Material
 ## Poster
 https://ibb.co/Jpmqn7p
+(Appendix)
 ## High-fidelity motion prototype
 https://www.figma.com/proto/hvmhCLvnmRnQYwoOtzMzWr/3500?node-id=6-2857&node-type=canvas&t=AdcMNNytjthdxTRm-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=6%3A2857 (Promotional materials)
 # 2. Prototype Deployment Instructions
