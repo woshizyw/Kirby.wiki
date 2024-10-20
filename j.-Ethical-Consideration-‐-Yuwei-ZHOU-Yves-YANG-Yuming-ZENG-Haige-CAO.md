@@ -1,9 +1,9 @@
 # 1. THE CURRENT SITUATION IS...
-International students often face challenges in maintaining exercise habits in new environments, mainly due to academic pressure, poor time management, and cultural differences. Existing sports apps and social platforms, although widely used, often fail to provide adequate incentives due to a lack of consideration of the specific needs of international students. Social isolation and language barriers further hinder their motivation to exercise. Therefore, it has become important to design more targeted social and mobile technology solutions for international students.
+Many fitness beginners struggle with limited flexibility due to gym schedules, overcrowded spaces, and unfamiliar equipment. They also find it difficult to stay motivated without workout companions, and repetitive solo routines often lead to boredom and inconsistency. Without social support, building sustainable fitness habits becomes even more challenging.
 
 # 2. THE STAKEHOLDERS ARE...
-## International students (primary user group) :
-They were the core users of the project and the goal of the study was to help them improve their motivation to exercise. The design and solutions of the program directly impact their exercise experience, health, and social engagement.
+## Fitness Beginners (University Students) (Primary user group)
+Fitness beginners are the primary users of FITLINK, often struggling with motivation, limited workout companions, and inconsistent exercise habits. The project aims to provide flexible, engaging fitness options beyond gyms, empowering them to stay active through social interaction and gamified experiences tailored to their needs.
 ## Universities and student Support Services:
 These institutions are responsible for the health, adjustment, and overall quality of life of international students and may be interested in how to help students integrate into campus life and improve health.
 ## Technical Developers and Designers:
