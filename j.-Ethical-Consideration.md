@@ -9,6 +9,13 @@
 5. WE TAKE RESPONSIBILITY FOR...   WE DO NOT TAKE RESPONSIBILITY FOR...
 
 
+
+
+
+
+下面是旧版
+
+
 1. Data Privacy and Security
 
 Ethical Consideration: Designers must prioritize user privacy, especially when handling sensitive health data.
