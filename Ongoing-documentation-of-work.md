@@ -66,9 +66,18 @@ It is planned to present the motion data detected by the sensor on the page, and
 
 
 
-# Prototype drawing and style design ---- Haige Cao
-Prototype drawing and style design
+# Haige Cao
 
+## ldeation (eg. brainstorming notes)
+
+Done （The details are in the corresponding document）
+
+## Scenario development
+
+Done （The details are in the corresponding document）
+
+## Interaction storyboards
+Done （The details are in the corresponding document）
 
 
 #  Yifei (Yves) Yang
