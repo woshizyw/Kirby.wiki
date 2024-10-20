@@ -23,6 +23,7 @@ How to use the application
 * Exercise Mode: Select an activity type and start a session to track progress/compete. 
 
 Hardware Demonstration
+
 ![image](https://github.com/user-attachments/assets/25b79888-06c7-44df-b8f9-e8fac1b48f55)
 
 How to Use the Hardware
