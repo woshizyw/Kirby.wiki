@@ -6,6 +6,9 @@ https://ibb.co/Jpmqn7p
 ## High-fidelity motion prototype
 https://www.figma.com/proto/hvmhCLvnmRnQYwoOtzMzWr/3500?node-id=6-2857&node-type=canvas&t=AdcMNNytjthdxTRm-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=6%3A2857 
 
+![image](https://github.com/user-attachments/assets/25b79888-06c7-44df-b8f9-e8fac1b48f55)
+
+
 (Promotional materials)
 # 2. Prototype Deployment Instructions
 The codebase has been uploaded to GitHub named ‘final’.
