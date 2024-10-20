@@ -24,6 +24,29 @@ Help international students build social connections and stimulate interest in s
 With these improvements, we hope to help international students better integrate into their new environment and maintain a healthy lifestyle.
 
 # 4. UNETHICAL SITUATIONS WITH OUR DESIGN...
+## Data privacy and overuse: 
+Long-term use of applications can accumulate a large amount of personal health data. If leaked or misused, it may violate privacy or be used for profit by criminals.
+
+## Inappropriate user use: 
+
+If inappropriate users gain access to the app, they could use the data to manipulate or bully, causing psychological harm to other users.
+
+## Account sharing problem: 
+
+Multiple users sharing one account can lead to data clutter, affecting real fitness progress and social interaction.
+
+## Misuse for other purposes: 
+
+If the app is used for non-fitness purposes, such as spying on employees or children, it may violate personal privacy.
+
+
+## Combined with other technologies: 
+
+Apps combined with advanced tracking or AI technologies may over-monitor users and violate their privacy.
+
+## Hacking: 
+
+If hacked, malicious actors may tamper with data, leak personal information, or even harass users.
 
 # 5. WE TAKE RESPONSIBILITY FOR...   WE DO NOT TAKE RESPONSIBILITY FOR...
 ## WE TAKE RESPONSIBILITY FOR
