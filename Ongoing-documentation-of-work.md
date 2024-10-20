@@ -79,6 +79,9 @@ Done （The details are in the corresponding document）
 ## Interaction storyboards
 Done （The details are in the corresponding document）
 
+## High-fidelity models
+![1729406247035](https://github.com/user-attachments/assets/36e845e8-01bd-4c5e-b5ac-666c3c3879f6)
+
 
 #  Yifei (Yves) Yang
 
