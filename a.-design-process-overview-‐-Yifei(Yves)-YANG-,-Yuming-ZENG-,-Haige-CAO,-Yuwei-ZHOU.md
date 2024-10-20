@@ -30,7 +30,8 @@ How to Use the Hardware
 * Step Counter: In the step race interface, shake the bracelet to record the user's steps. Use the ‘End’ button to end the session and display the results.
 * High Kick Counter: In the high kick interface, touch the button on the bracelet to record the user's high lift score. Use the ‘End’ button to end the session and display the results.
 
-DEMO for how to use physical interaction device:
+Hardware Demonstration Description
+
 ![image](https://github.com/user-attachments/assets/72fac30a-31f3-4866-8148-29a75f5d9146)
 
 # 3. Problem Space
