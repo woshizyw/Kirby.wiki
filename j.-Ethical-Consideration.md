@@ -26,6 +26,14 @@ With these improvements, we hope to help international students better integrate
 # 4. UNETHICAL SITUATIONS WITH OUR DESIGN...
 
 # 5. WE TAKE RESPONSIBILITY FOR...   WE DO NOT TAKE RESPONSIBILITY FOR...
+## WE TAKE RESPONSIBILITY FOR
+### User Privacy and Data Security:
+When dealing with international students' personal data (such as health information, sports records), we ensure strict privacy protection and avoid data breaches. Because students' personal health and exercise data are sensitive information, it is our responsibility to protect their privacy.
+Cultural Sensitivity: During the design process, we ensure that we respect the cultural background and diversity of our international students and avoid any content that could cause cultural misunderstanding or offence. Because cultural differences are an important factor in the student experience, the design must be inclusive and respectful.
+### Inclusivity and Accessibility: 
+Ensure that all international students, regardless of technical level, language ability or physical condition, are able to use and benefit from it. We need to avoid any user backlash due to technical design.
+### Promoting Healthy Habits Without Harm: 
+We are responsible for the design of health guidance content to ensure that no physical harm is caused by misleading or encouraging excessive exercise, etc. Health promotion should be based on scientific evidence.
 
 
 
