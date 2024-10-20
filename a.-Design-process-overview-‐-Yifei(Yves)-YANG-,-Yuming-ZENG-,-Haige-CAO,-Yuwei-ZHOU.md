@@ -45,10 +45,10 @@ FITLINK aims to offer flexible, social fitness experiences, personalized support
 # 4. Design Process
 ## 4.1 Research: Identifying User Needs
 The design process began with observations, interviews, and cultural probes to uncover challenges young people and international students face in fitness. Key findings showed that university students who are fitness beginners, preferring flexible workouts beyond gyms and valuing social interaction. Four challenges were identified:
-Dependence on Gym Facilities: Limited flexibility with crowded spaces and unfamiliar equipment.
-Limited Workout Companions: Difficulty finding partners reduces motivation.
-Boring Solo Routines: Repetitive exercises lead to boredom and inconsistency.
-Lack of Motivation: Without social support, long-term fitness habits are hard to build.
+* Dependence on Gym Facilities: Limited flexibility with crowded spaces and unfamiliar equipment.
+* Limited Workout Companions: Difficulty finding partners reduces motivation.
+* Boring Solo Routines: Repetitive exercises lead to boredom and inconsistency.
+* Lack of Motivation: Without social support, long-term fitness habits are hard to build.
 ## 4.2 Design: Creating FITLINK
 To address these challenges, the team developed FITLINK, a social fitness app inspired by WeChat’s “Shake” function. The app offers random matchmaking in custom challenge rooms with real-time data synchronization for friendly competition. Leaderboards and progress logs gamify the experience, promoting engagement through companionship and accountability. The team used scenarios and storyboards to further refine the concept.
 ## 4.3 User Testing and Iterative Improvements
