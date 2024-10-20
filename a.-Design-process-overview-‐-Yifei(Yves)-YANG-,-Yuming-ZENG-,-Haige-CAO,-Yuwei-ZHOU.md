@@ -44,9 +44,7 @@ FITLINK aims to offer flexible, social fitness experiences, personalized support
 
 # 4. Design Process
 ## 4.1 Research: Identifying User Needs
-The design process began with observations, interviews, and cultural probes to uncover challenges young people and international students face in staying active. 
-Key findings showed that time management and academic stress were significant barriers to exercise. While many users preferred solo workouts, social interaction was found to boost motivation. These insights led to the development of a personalized workout recommendation system to help users manage their time effectively and stay socially engaged.
-After the first stand-up meeting, the focus narrowed to university students who are fitness beginners, preferring flexible workouts beyond gyms and valuing social interaction. Four challenges were identified:
+The design process began with observations, interviews, and cultural probes to uncover challenges young people and international students face in fitness. Key findings showed that university students who are fitness beginners, preferring flexible workouts beyond gyms and valuing social interaction. Four challenges were identified:
 Dependence on Gym Facilities: Limited flexibility with crowded spaces and unfamiliar equipment.
 Limited Workout Companions: Difficulty finding partners reduces motivation.
 Boring Solo Routines: Repetitive exercises lead to boredom and inconsistency.
