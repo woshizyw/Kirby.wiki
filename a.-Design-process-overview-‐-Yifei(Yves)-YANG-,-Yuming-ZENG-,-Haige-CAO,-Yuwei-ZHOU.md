@@ -24,6 +24,7 @@ How to use the application
 * Exercise Mode: Select an activity type and start a session to track progress/compete. 
 
 Hardware Demonstration(Arduino)
+
 ![image](https://github.com/user-attachments/assets/25b79888-06c7-44df-b8f9-e8fac1b48f55)
 
 How to Use the Hardware
@@ -31,6 +32,7 @@ How to Use the Hardware
 * High Kick Counter: In the high kick interface, touch the button on the bracelet to record the user's high lift score. Use the ‘End’ button to end the session and display the results.
 
 Hardware Demonstration Description
+
 ![image](https://github.com/user-attachments/assets/72fac30a-31f3-4866-8148-29a75f5d9146)
 
 # 3. Problem Space
