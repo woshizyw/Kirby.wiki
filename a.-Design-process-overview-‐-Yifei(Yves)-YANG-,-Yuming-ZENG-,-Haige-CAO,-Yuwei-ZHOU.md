@@ -61,7 +61,7 @@ Storyboard
 To address these challenges, the team developed FITLINK, a social fitness app inspired by WeChat’s “Shake” function. The app offers random matchmaking in custom challenge rooms with real-time data synchronization for friendly competition. Leaderboards and progress logs gamify the experience, promoting engagement through companionship and accountability. 
 
 Interface Design - High Fidelity Mockup
-![de4a3bc6bbac221234ff0c282cf8d4b](https://github.com/user-attachments/assets/d2a1c34b-bb27-4795-a5e9-84474ca582bf)
+![1729406247035](https://github.com/user-attachments/assets/311ff561-5dc5-48b5-91f9-5f4830fd2cbb)
 
 ## 4.3 User Testing and Iterative Improvements
 User testing provided key insights, leading to improvements such as:
