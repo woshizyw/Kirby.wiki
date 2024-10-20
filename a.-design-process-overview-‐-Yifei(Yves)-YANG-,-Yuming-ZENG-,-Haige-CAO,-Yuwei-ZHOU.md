@@ -86,3 +86,7 @@ Leveraging idle games to incentivize intermittent and frequent practice of deep 
 
 
 Perez, C., & Sokolova, K. (2023). Is there a community of French fitness influencers on YouTube? A social network analysis approach to YouTube engagement. Proceedings of the 10th Multidisciplinary International Social Networks Conference, 13–19.[ https://doi.org/10.1145/3624875.3624878](https://doi.org/10.1145/3624875.3624878)
+
+# Appendix
+
+![Frame 197](https://github.com/user-attachments/assets/eb0dc8bc-928c-4a47-b1e3-c83278f539ee)
