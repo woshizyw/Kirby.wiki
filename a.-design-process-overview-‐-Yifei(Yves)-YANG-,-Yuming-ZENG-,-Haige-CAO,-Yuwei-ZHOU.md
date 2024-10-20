@@ -10,7 +10,11 @@ https://www.figma.com/proto/hvmhCLvnmRnQYwoOtzMzWr/3500?node-id=6-2857&node-type
 
 ## Physical interaction device
 
+A picture of the successful deployment of the physical interaction device prototype:
 ![image](https://github.com/user-attachments/assets/25b79888-06c7-44df-b8f9-e8fac1b48f55)
+
+Hand-drawn schematic of the prototype principle of the physical interaction device:
+![image](https://github.com/user-attachments/assets/72fac30a-31f3-4866-8148-29a75f5d9146)
 
 
 
@@ -97,4 +101,5 @@ Perez, C., & Sokolova, K. (2023). Is there a community of French fitness influen
 
 # Appendix
 
+Team Design Presentation Poster
 ![Frame 197](https://github.com/user-attachments/assets/eb0dc8bc-928c-4a47-b1e3-c83278f539ee)
