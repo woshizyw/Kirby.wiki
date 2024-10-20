@@ -14,6 +14,12 @@ Responsible for providing fitness facilities and sports services on campus, they
 Researchers in the fields of health management, exercise science, and user experience design who may be interested in the research results of the project in order to advance the development of related fields.
 
 # 3. OUR DESIGN INTENTIONS ARE...
+Our design intention is to enhance the motivation of international students to exercise through social and mobile technologies. We want to change the following:
+
+Increasing participation in sports: addressing the problem of international students having difficulty adhering to sports due to cultural differences and social isolation.
+## Provide personalized support: design sports applications that better match the cultural background and language needs of international students.
+## Enhance social connections: Help international students build social connections and stimulate interest in sports through sports communities and group events.
+With these improvements, we hope to help international students better integrate into their new environment and maintain a healthy lifestyle.
 
 # 4. UNETHICAL SITUATIONS WITH OUR DESIGN...
 
