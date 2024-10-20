@@ -35,8 +35,19 @@ Ensure that all international students, regardless of technical level, language 
 ### Promoting Healthy Habits Without Harm: 
 We are responsible for the design of health guidance content to ensure that no physical harm is caused by misleading or encouraging excessive exercise, etc. Health promotion should be based on scientific evidence.
 
+## WE DO NOT TAKE RESPONSIBILITY FOR
 
+### Medical or Psychological Issues: 
+Our program is not a medical tool and cannot provide professional medical advice or treatment to international students. Medical or mental health professionals should be responsible for dealing with students' health or psychological problems. Our responsibility is limited to promoting a healthy lifestyle, but it is not a substitute for medical intervention.
 
+### External Social and Cultural Barriers: 
+Programs cannot address all external social or cultural barriers (such as visa issues, language barriers, or social discrimination). These issues fall under the responsibility of university support services or government agencies and are beyond the direct reach of our project.
+
+### User Non-compliance: 
+If a user does not use the product or app as recommended, or does not participate in the project at all, we cannot be responsible for their health or exercise results. The user's behavioral choices are their personal responsibility.
+
+### Third-party Technology Failures: 
+The project may rely on third-party technology platforms (such as fitness trackers or social media), but we cannot be held responsible for technical failures or data breaches on these platforms, which are the responsibility of the respective platform vendors.
 
 
 
