@@ -14,14 +14,12 @@ A picture of the successful deployment of the physical interaction device protot
 ![image](https://github.com/user-attachments/assets/25b79888-06c7-44df-b8f9-e8fac1b48f55)
 
 # 2. Prototype Deployment Instructions
-
-
 ***
-Deploy the Application
-The codebase has been uploaded to GitHub named ‘final’.
-Clone the repository to your local machine.
-Ensure you have a compatible browser to run the HTML files locally.
-Open index.html in your browser to start using the app.
+How to deploy the application
+* The codebase has been uploaded to GitHub named ‘final’.
+* Clone the repository to your local machine.
+* Ensure you have a compatible browser to run the HTML files locally.
+* Open index.html in your browser to start using the app.
 
 ***
 How to use the application
