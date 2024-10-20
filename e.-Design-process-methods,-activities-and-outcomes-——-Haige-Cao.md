@@ -21,6 +21,9 @@ We ultimately plan to use mobile technology and wearable devices to realize the 
 
 In order to better determine the prototype and functions of FITLINK, I portrayed the problem space and concepts in Storyboard and Scenario, so that team members can better understand the design concept of FITLINK and prepare for the simulation of the later prototype.
 
+# Persona Identify
+![1729403326412](https://github.com/user-attachments/assets/b0d83884-dbf8-41d9-a426-e711ed93aa5f)
+
 # User Scenario for FITLINK
 
 **User:**
