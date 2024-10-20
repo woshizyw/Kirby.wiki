@@ -13,26 +13,32 @@ https://www.figma.com/proto/hvmhCLvnmRnQYwoOtzMzWr/3500?node-id=6-2857&node-type
 A picture of the successful deployment of the physical interaction device prototype:
 ![image](https://github.com/user-attachments/assets/25b79888-06c7-44df-b8f9-e8fac1b48f55)
 
-Hand-drawn schematic of the prototype principle of the physical interaction device:
-![image](https://github.com/user-attachments/assets/72fac30a-31f3-4866-8148-29a75f5d9146)
-
-
-
 # 2. Prototype Deployment Instructions
+
+
+***
+Deploy the Application
 The codebase has been uploaded to GitHub named ‘final’.
 Clone the repository to your local machine.
 Ensure you have a compatible browser to run the HTML files locally.
 Open index.html in your browser to start using the app.
 
+***
+How to use the application
+* Usage Homepage: Click on the '+' button to create a new post. The "Like" and "Comment" icons allow interaction with posts. 
+* Activity Page: View and join fitness challenges. 
+* Profile Page: View personal fitness data, updates, collections, activity plans, and achievements. 
+* Exercise Mode: Select an activity type and start a session to track progress/compete. 
 
-Usage Homepage: Click on the '+' button to create a new post. The "Like" and "Comment" icons allow interaction with posts. 
-Activity Page: View and join fitness challenges. 
-Profile Page: View personal fitness data, updates, collections, activity plans, and achievements. 
-Exercise Mode: Select an activity type and start a session to track progress/compete. 
-Step Counter: In the step race interface, shake the bracelet to record the user's steps. Use the ‘End’ button to end the session and display the results.
+***
+How to Use the Hardware
+* Step Counter: In the step race interface, shake the bracelet to record the user's steps. Use the ‘End’ button to end the session and display the results.
+* High Kick Counter: In the high kick interface, touch the button on the bracelet to record the user's high lift score. Use the ‘End’ button to end the session and display the results.
 
+***
+DEMO for how to use physical interaction device:
+![image](https://github.com/user-attachments/assets/72fac30a-31f3-4866-8148-29a75f5d9146)
 
-High Kick Counter: In the high kick interface, touch the button on the bracelet to record the user's high lift score. Use the ‘End’ button to end the session and display the results.
 # 3. Problem Space
 Many university students and fitness beginners struggle to maintain consistent exercise habits due to academic pressure, irregular schedules, and limited workout companions. They prefer flexible exercise options beyond gym settings but lack the motivation and social interaction to stay engaged.
 
